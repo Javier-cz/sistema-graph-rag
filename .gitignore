@@ -1,0 +1,72 @@
+# Credenciales y variables de entorno
+.env
+.env.*
+!.env.example
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+*.bak_*
+*backup*
+*respaldo*
+
+# Versiones antiguas
+ragas_evaluator_antes_*.py
+
+# Documentos cargados
+data/uploads/
+data/openterms_archive/
+
+# Resultados experimentales preliminares
+/resultados_ragas/
+/evaluacion_tesis/resultados_ragas/
+/evaluacion_tesis/resultados_ragas_10_contextos/
+/evaluacion_tesis/resultados_ragas_50_hibrido/
+/evaluacion_tesis/resultados_ragas_semanticos/
+/evaluacion_tesis/piloto_precision_6/
+/evaluacion_tesis/ragas_comparativo_v3_30/
+/evaluacion_tesis/auditoria_comparativo_30/
+
+# Datos privados de evaluadores
+/evaluacion_tesis/valoracion_humana/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Distribuciones
+build/
+dist/
+*.egg-info/
+
+# Mantener estructura de datos sin archivos locales
+!/data/uploads/
+/data/uploads/*
+!/data/uploads/.gitkeep
+
+/data/documents/*
+!/data/documents/.gitkeep
+
+/data/processed/*
+!/data/processed/.gitkeep

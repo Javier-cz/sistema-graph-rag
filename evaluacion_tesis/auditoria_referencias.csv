@@ -1,0 +1,1260 @@
+﻿plataforma,comparacion_id,numero,pregunta,respuesta_referencia,evidencia_v1,evidencia_v2,validacion_v1,validacion_v2,pregunta_completa,estado_referencia,revision_humana,observaciones
+Sin nombre,11a5ebfd-a1b8-466f-bd3c-bfb0bb59d69d,1,¿Cómo cambió la definición del nivel de severidad Urgent entre las versiones de 2022 y 2024?,"En 2022, la definición incluía los problemas que afectaban a la mayoría de usuarios o provocaban una degradación severa del rendimiento. En la versión posterior, el criterio de degradación severa fue sustituido por la afectación de una función crítica del servicio.",performance is severely,respect to a critical function,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,11a5ebfd-a1b8-466f-bd3c-bfb0bb59d69d,2,¿Cuál es el tiempo de respuesta inicial establecido para los incidentes de severidad Urgent?,OneStream establece un tiempo de respuesta inicial de cuatro horas desde el reporte para los incidentes clasificados como Urgent. Esta condición aparece en las dos versiones analizadas.,Urgent Problem that causes Service Four hours from,Urgent Problem that causes Service Four hours from,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,11a5ebfd-a1b8-466f-bd3c-bfb0bb59d69d,3,¿Qué tiempo de respuesta inicial establece OneStream para los problemas de severidad Normal?,"Para los problemas clasificados con severidad Normal, OneStream establece un tiempo de respuesta inicial de un día hábil desde el reporte en ambas versiones.",Normal Problem that causes Service One business day,Normal Problem that causes Service One business day,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,11a5ebfd-a1b8-466f-bd3c-bfb0bb59d69d,4,¿Cuál es el tiempo de respuesta inicial para los problemas de baja severidad (Low)?,"Los problemas de baja severidad tienen establecido un tiempo de respuesta inicial de un día hábil desde el reporte, según las tablas de soporte de ambas versiones documentales.",Low Service is functioning in all One business day,Low Service is functioning in all One business day,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,11a5ebfd-a1b8-466f-bd3c-bfb0bb59d69d,5,¿Cómo cambió el número máximo de contactos autorizados para recibir soporte directo?,El límite aumentó de cuatro contactos de soporte directo en la versión anterior a seis contactos en la versión nueva.,Direct support is limited to four named direct-support,Direct support is limited to six (6) named direct-support,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,11a5ebfd-a1b8-466f-bd3c-bfb0bb59d69d,6,¿Qué porcentaje de disponibilidad mensual establece OneStream?,"OneStream establece una disponibilidad mínima del 99,9 % por mes calendario completo para las instancias de producción, excluyendo el mantenimiento programado.",Available at least 99.9% of the time each full,Available at least 99.9% of the time each full,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,11a5ebfd-a1b8-466f-bd3c-bfb0bb59d69d,7,¿Con cuánta anticipación debe notificarse el mantenimiento programado?,El mantenimiento programado debe notificarse con al menos 72 horas de anticipación.,designates with at least 72 hours,designates with at least 72 hours,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,11a5ebfd-a1b8-466f-bd3c-bfb0bb59d69d,8,¿Qué créditos de servicio corresponden al segundo y tercer incumplimiento del nivel de disponibilidad en seis meses?,El segundo incumplimiento genera un crédito del 10 % de las tarifas correspondientes al mes afectado y el tercero genera un crédito del 20 %.,"consecutive calendar months, a Service Credit of 10%","consecutive calendar months, a Service Credit of 10%",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,11a5ebfd-a1b8-466f-bd3c-bfb0bb59d69d,9,¿Qué plazo establece la versión nueva para solicitar un crédito por incumplimiento del servicio?,"En la versión de 2022, el cliente debía solicitar el crédito por incumplimiento del nivel de servicio dentro de los 15 días hábiles posteriores al incumplimiento. En la versión de 2024, el plazo cambió a 30 días calendario posteriores al incumplimiento del nivel de servicio.",Customer must request such Service Credit within 15,Customer must request such Service Credit within 30,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,11a5ebfd-a1b8-466f-bd3c-bfb0bb59d69d,10,"¿Qué tiempos de respuesta inicial establece OneStream para los problemas críticos, urgentes, normales y de baja severidad?","La tabla de soporte establece dos horas para problemas críticos, cuatro horas para urgentes y un día hábil para problemas normales y de baja severidad.",Business Problem that causes Service Two hours from,Business Problem that causes Service Two hours from,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,510f54a8-f412-4a38-909f-359ce199fdce,1,¿Qué cambio se produjo respecto a Numeración de definición entre la versión anterior y la versión nueva del documento?,"La numeración de la definición de 'SaaS' cambia de '1.1 1' en la versión anterior a '1.11' en la versión nueva.
+
+Impacto descrito: Cambia la referencia interna al número de la cláusula o subcláusula.","1.1 1 “SaaS” means software-as-a-service where Licensor hosts software (directly or indirectly) for and provides Licensee
+with access to use the software. For the avoidance of doubt, SaaS does not include Licensed Software.","1.11 “SaaS” means software-as-a-service where Licensor hosts software (directly or indirectly) for and provides Licensee
+with access to use the software. For the avoidance of doubt, SaaS does not include Licensed Software.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,510f54a8-f412-4a38-909f-359ce199fdce,2,¿Qué derechos de uso concede Momentive al cliente sobre el software y los servicios SaaS?,"Momentive concede al cliente una licencia no exclusiva e intransferible para utilizar el software licenciado y acceder a los servicios SaaS únicamente con fines empresariales internos, durante el período establecido en el formulario de pedido y sujeto a las restricciones contractuales.","Licensor hereby grants to Licensee a non-exclusive, non-transferable license to use the Licensed Software","Licensor hereby grants to Licensee a non-exclusive, non-transferable license to use the Licensed Software",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,510f54a8-f412-4a38-909f-359ce199fdce,3,¿Qué cambio se produjo respecto a Obligaciones del Licenciatario (5.2(d)) entre la versión anterior y la versión nueva del documento?,"En la obligación (d), el texto 'all equipment, material, information, data, network access' se amplía a 'all equipment, material, information, data, network access and/or'.
+
+Impacto descrito: La lista de elementos que el Licenciatario debe poner a disposición del Licensor se extiende con 'and/or', lo que puede modificar la interpretación de la obligación (por ejemplo, indicando que los elementos son alternativos o acumulativos).","5.2 Licensee Obligations. Licensee acknowledges and agrees that performance of Professional Services is heavily
+dependent upon information and responses to be provided by Licensee. Accordingly, in addition to any specific
+responsibilities set out in the Order Form, Licensee shall: (a) provide the appropriate and necessary resources, and
+timely and accurate information and documentation, as reasonably required by Licensor, to allow Licensor to
+perform the Professional Services and develop the Deliverables; (b) carry out reviews and respond to requests for
+approval and information on a timely basis; (c) ensure that Licensor has available to them personnel familiar with
+Licensee’s requirements and with the expertise necessary to permit Licensor to undertake and complete the
+Professional Services; and (d) make available to Licensor all equipment, material, information, data, network access","5.2 Licensee Obligations. Licensee acknowledges and agrees that performance of Professional Services is heavily
+dependent upon information and responses to be provided by Licensee. Accordingly, in addition to any specific
+responsibilities set out in the Order Form, Licensee shall: (a) provide the appropriate and necessary resources, and
+timely and accurate information and documentation, as reasonably required by Licensor, to allow Licensor to perform
+the Professional Services and develop the Deliverables; (b) carry out reviews and respond to requests for approval
+and information on a timely basis; (c) ensure that Licensor has available to them personnel familiar with Licensee’s
+requirements and with the expertise necessary to permit Licensor to undertake and complete the Professional
+Services; and (d) make available to Licensor all equipment, material, information, data, network access and/or",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,510f54a8-f412-4a38-909f-359ce199fdce,4,¿En qué circunstancias puede divulgarse información confidencial por una exigencia legal?,"La parte receptora puede divulgar información confidencial cuando lo exija la legislación aplicable o una autoridad legal o gubernamental competente. El acuerdo también contempla notificar oportunamente a la parte divulgadora y cooperar razonablemente frente a dicha solicitud, bajo las condiciones contractuales.",Recipient may disclose Confidential,Recipient may disclose Confidential,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,510f54a8-f412-4a38-909f-359ce199fdce,5,¿Qué cambio se produjo respecto a Ley aplicable entre la versión anterior y la versión nueva del documento?,"La ley aplicable cambió de 'State of Delaware' a 'State of Tennessee'.
+
+Impacto descrito: Los términos se regirán e interpretarán según las leyes de un estado diferente.","12.10 Governing Law and Venue. These Terms and Conditions and all matters arising out of or relating to the Agreement
+will be governed by and construed in accordance with the laws of the State of Delaware, except for its conflict of
+law provisions, which will not apply. The parties agree that the United Nations Convention on Contracts for the
+International Sale of Goods and the Uniform Computer Information Transactions Act are specifically excluded from
+application to these Terms and Conditions. All such disputes will be brought and decided in a court of law in the State
+of Delaware.","12.10 Governing Law and Venue. These Terms and Conditions and all matters arising out of or relating to the Agreement
+will be governed by and construed in accordance with the laws of the State of Tennessee, except for its conflict of
+law provisions, which will not apply. The parties agree that the United Nations Convention on Contracts for the
+International Sale of Goods and the Uniform Computer Information Transactions Act are specifically excluded from
+application to these Terms and Conditions. All such disputes will be brought and decided in a court of law in the State
+of Tennessee.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,510f54a8-f412-4a38-909f-359ce199fdce,6,¿Qué cambio se produjo respecto a Fuero competente entre la versión anterior y la versión nueva del documento?,"El fuero para resolver disputas cambió de 'State of Delaware' a 'State of Tennessee'.
+
+Impacto descrito: Los litigios deberán presentarse y decidirse en los tribunales de un estado diferente.","12.10 Governing Law and Venue. These Terms and Conditions and all matters arising out of or relating to the Agreement
+will be governed by and construed in accordance with the laws of the State of Delaware, except for its conflict of
+law provisions, which will not apply. The parties agree that the United Nations Convention on Contracts for the
+International Sale of Goods and the Uniform Computer Information Transactions Act are specifically excluded from
+application to these Terms and Conditions. All such disputes will be brought and decided in a court of law in the State
+of Delaware.","12.10 Governing Law and Venue. These Terms and Conditions and all matters arising out of or relating to the Agreement
+will be governed by and construed in accordance with the laws of the State of Tennessee, except for its conflict of
+law provisions, which will not apply. The parties agree that the United Nations Convention on Contracts for the
+International Sale of Goods and the Uniform Computer Information Transactions Act are specifically excluded from
+application to these Terms and Conditions. All such disputes will be brought and decided in a court of law in the State
+of Tennessee.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,510f54a8-f412-4a38-909f-359ce199fdce,7,¿Qué cambio se produjo respecto a Honorarios legales entre la versión anterior y la versión nueva del documento?,"Se agregó una cláusula que establece el derecho de la parte vencedora en una acción legal a recuperar los honorarios de abogados y costos razonables de la parte no vencedora.
+
+Impacto descrito: Se introduce una obligación de pago de costas legales para la parte que no prevalezca en un litigio derivado del acuerdo.",,"12.11 Legal Fees. In the event that either party commences legal action to enforce the terms of this Agreement, the
+prevailing party in such legal action shall be entitled to recover from the non-prevailing party, reasonable attorney’s
+fees and costs, in addition to any monetary damages hereunder. The prevailing party shall be deemed to be the party
+that obtains the most relief or other result(s) sought by such party in the legal action.",SIN_EVIDENCIA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,510f54a8-f412-4a38-909f-359ce199fdce,8,¿Cómo se integra el acuerdo contractual entre el licenciante y el cliente?,El acuerdo entre el licenciante y el cliente se relaciona con los productos descritos en el formulario de pedido suscrito por las partes. Las condiciones generales constituyen uno de los componentes que forman parte de dicho acuerdo.,The agreement (the “Agreement”) between the Licensor and,The agreement (the “Agreement”) between the Licensor and,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,510f54a8-f412-4a38-909f-359ce199fdce,9,¿En qué condiciones se aplican los términos contractuales a los servicios proporcionados por afiliadas o subsidiarias de Momentive?,"Los términos y condiciones se aplican al software licenciado, los servicios SaaS y los servicios de soporte proporcionados por afiliadas o subsidiarias del licenciante, salvo que el licenciante y el cliente acuerden específicamente otra disposición por escrito.",Unless otherwise specifically agreed upon in writing by,Unless otherwise specifically agreed upon in writing by,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,510f54a8-f412-4a38-909f-359ce199fdce,10,¿Quiénes se consideran usuarios autorizados según los términos contractuales de Momentive?,"Los usuarios autorizados comprenden empleados, consultores o miembros del cliente, así como determinados terceros identificados expresamente en el formulario de pedido, a quienes el cliente autoriza para acceder a los productos o utilizarlos en su representación.",Authorized Users,Authorized Users,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,3bb39dfd-3740-4e75-9ab6-c3767fefaf1b,1,¿Qué cambio se produjo respecto a Definición de Customer Data - Exclusión entre la versión anterior y la versión nueva del documento?,"En la versión anterior se excluye de la definición de 'Customer Data' un 'Cloud Service' (singular). En la versión nueva se excluyen 'Cloud Services' (plural).
+
+Impacto descrito: La exclusión se amplía de un servicio en la nube individual a múltiples servicios en la nube.","Support Services and Professional Services. For avoidance of doubt, any references to “Service” or “Subscription Service” in the
+Agreement shall mean Cloud Service as defined here.
+“Customer Data” means all software, data (including Personal Data), text, images, audio, video, photographs, non-Oracle or
+Third-Party Applications, and other content and material, in any format, provided by Customer or any of Customer’s Users that
+is stored in, or run on or through, the Cloud Service. A Cloud Service provided under the Agreement, Oracle software, other
+Oracle products and services, and Oracle intellectual property, and all derivative works thereof, do not fall within the meaning
+of the term “Customer Data.” Customer Data includes any third party content that is brought by Customer into the Cloud Service
+by Customer’s use of the Cloud Service or any Oracle-provided tools.
+""Deliverables” means anything developed by Oracle, including training materials, and delivered to Customer as part of the","Support Services and Professional Services. For avoidance of doubt, any references to “Service” or “Subscription Service” in the
+Agreement shall mean Cloud Service as defined here.
+“Customer Data” means all software, data (including Personal Data), text, images, audio, video, photographs, non-Oracle or
+Third-Party Applications, and other content and material, in any format, provided by Customer or any of Customer’s Users that
+is stored in, or run on or through, the Cloud Service. Cloud Services provided under the Agreement, Oracle software, other
+Oracle products and services, and Oracle intellectual property, and all derivative works thereof, do not fall within the meaning
+of the term “Customer Data.” Customer Data includes any third party content that is brought by Customer into the Cloud Service
+by Customer’s use of the Cloud Service or any Oracle-provided tools.
+""Deliverables” means anything developed by Oracle, including training materials, and delivered to Customer as part of the",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,3bb39dfd-3740-4e75-9ab6-c3767fefaf1b,2,¿Qué cambio se produjo respecto a Identificador de versión del documento entre la versión anterior y la versión nueva del documento?,"La versión del documento cambia de 'Cloud_NSGBU Main Terms of Service_v060124_US_ENG' a 'Cloud_NSGBU Main Terms of Service_v061625_US_ENG'.
+
+Impacto descrito: Se actualiza la referencia a una versión posterior del documento.","other Oracle documents that are referenced in, or incorporated into, Customer’s Estimate/Order Form for Services.
+“Professional Services” means Training Services (as defined below) and the general consulting, implementation and/or
+training services to be provided to Customer pursuant to the terms hereof, and an Estimate/Order Form or SOW, as applicable.
+""Services” means, collectively, the Cloud Services, Support Services and Professional Services.
+“SOW” means a separate document, entitled Statement of Work, between Oracle and Customer, signed by both parties, that
+details the Professional Services to be delivered by Oracle.
+“SuiteApp” means a collection of customizations, data, configurations, or modifications of standard objects created using the
+SuiteCloud Technologies for use in the Cloud Service. For the avoidance of doubt, a bundle is one type of SuiteApp.
+Cloud_NSGBU Main Terms of Service_v060124_US_ENG Page 1 of 8
+Oracle America, Inc.","other Oracle documents that are referenced in, or incorporated into, Customer’s Estimate/Order Form for Services.
+“Professional Services” means Training Services (as defined below) and the general consulting, implementation and/or
+training services to be provided to Customer pursuant to the terms hereof, and an Estimate/Order Form or SOW, as applicable.
+""Services” means, collectively, the Cloud Services, Support Services and Professional Services.
+“SOW” means a separate document, entitled Statement of Work, between Oracle and Customer, signed by both parties, that
+details the Professional Services to be delivered by Oracle.
+“SuiteApp” means a collection of customizations, data, configurations, or modifications of standard objects created using the
+SuiteCloud Technologies for use in the Cloud Service. For the avoidance of doubt, a bundle is one type of SuiteApp.
+Cloud_NSGBU Main Terms of Service_v061625_US_ENG Page 1 of 8
+Oracle America, Inc.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,3bb39dfd-3740-4e75-9ab6-c3767fefaf1b,3,¿Qué cambio se produjo respecto a Alcance del derecho de uso para subsidiarias entre la versión anterior y la versión nueva del documento?,"En la versión anterior, el derecho de uso se aplica solo si el cliente ordena 'NetSuite OneWorld Cloud Service'. En la nueva versión, también se aplica si el cliente ha obtenido el derecho a usar 'NetSuite Subsidiary Management' (cada uno un 'Subsidiary Service').
+
+Impacto descrito: Se amplía el alcance de los servicios que otorgan el derecho de uso a las subsidiarias de propiedad mayoritaria del cliente.","NetSuite OneWorld Cloud Services. If Customer orders NetSuite OneWorld Cloud Service under an Estimate/Order Form,
+Customer and Customer’s majority owned subsidiaries shall have the non-exclusive, worldwide, limited right to use the Services
+ordered by Customer under that Estimate/Order Form only, during the applicable period set forth in that Estimate/Order Form
+or SOW, solely for their internal business operations. All Users must comply with the Agreement and the applicable
+Estimate/Order Form, and Customer is responsible for its Users’ compliance with the Agreement and the applicable
+Estimate/Order Form. Customer’s majority owned subsidiaries shall have no right to use the Services ordered by Customer
+under other Estimates/Order Forms or SOW that do not include the NetSuite OneWorld Cloud Service. Customer acknowledges
+and agrees that if the Customer has ordered NetSuite OneWorld Cloud Service then:","NetSuite OneWorld Cloud Services. If Customer orders NetSuite OneWorld Cloud Service or has obtained the right to use the
+NetSuite Subsidiary Management (each a “Subsidiary Service” and collectively the “Subsidiary Services”), Customer and
+Customer’s majority owned subsidiaries shall have the non-exclusive, worldwide, limited right to use the Subsidiary Services
+ordered by Customer, during the applicable period set forth in the Estimate/Order Form or SOW, solely for their internal
+business operations. Customer is responsible for its Users’ compliance with the Agreement and the applicable Estimate/Order
+Form under which the Subsidiary Services were ordered.
+Customer acknowledges and agrees that if the Customer has obtained the rights to use the Subsidiary Services:
+i. the combined use of the Subsidiary Services by Customer and Customer’s majority owned subsidiaries must not exceed
+the quantities and usage limits described in the applicable Estimate/Order Form;",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,3bb39dfd-3740-4e75-9ab6-c3767fefaf1b,4,¿Qué cambio se produjo respecto a Término para referirse a los servicios entre la versión anterior y la versión nueva del documento?,"En la versión anterior, el derecho de uso se refiere a 'the Services ordered by Customer under that Estimate/Order Form'. En la nueva versión, se refiere a 'the Subsidiary Services ordered by Customer'.
+
+Impacto descrito: Se introduce un término nuevo y específico ('Subsidiary Services') para agrupar los servicios que otorgan este derecho.","NetSuite OneWorld Cloud Services. If Customer orders NetSuite OneWorld Cloud Service under an Estimate/Order Form,
+Customer and Customer’s majority owned subsidiaries shall have the non-exclusive, worldwide, limited right to use the Services
+ordered by Customer under that Estimate/Order Form only, during the applicable period set forth in that Estimate/Order Form
+or SOW, solely for their internal business operations. All Users must comply with the Agreement and the applicable
+Estimate/Order Form, and Customer is responsible for its Users’ compliance with the Agreement and the applicable
+Estimate/Order Form. Customer’s majority owned subsidiaries shall have no right to use the Services ordered by Customer
+under other Estimates/Order Forms or SOW that do not include the NetSuite OneWorld Cloud Service. Customer acknowledges
+and agrees that if the Customer has ordered NetSuite OneWorld Cloud Service then:","NetSuite OneWorld Cloud Services. If Customer orders NetSuite OneWorld Cloud Service or has obtained the right to use the
+NetSuite Subsidiary Management (each a “Subsidiary Service” and collectively the “Subsidiary Services”), Customer and
+Customer’s majority owned subsidiaries shall have the non-exclusive, worldwide, limited right to use the Subsidiary Services
+ordered by Customer, during the applicable period set forth in the Estimate/Order Form or SOW, solely for their internal
+business operations. Customer is responsible for its Users’ compliance with the Agreement and the applicable Estimate/Order
+Form under which the Subsidiary Services were ordered.
+Customer acknowledges and agrees that if the Customer has obtained the rights to use the Subsidiary Services:
+i. the combined use of the Subsidiary Services by Customer and Customer’s majority owned subsidiaries must not exceed
+the quantities and usage limits described in the applicable Estimate/Order Form;",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,3bb39dfd-3740-4e75-9ab6-c3767fefaf1b,5,¿Qué cambio se produjo respecto a Responsabilidad del cliente entre la versión anterior y la versión nueva del documento?,"En la versión anterior, se establece que 'All Users must comply... and Customer is responsible for its Users’ compliance...'. En la nueva versión, se simplifica a 'Customer is responsible for its Users’ compliance...'.
+
+Impacto descrito: Se elimina la declaración explícita de que 'Todos los Usuarios deben cumplir', manteniendo solo la responsabilidad del cliente por dicho cumplimiento.","NetSuite OneWorld Cloud Services. If Customer orders NetSuite OneWorld Cloud Service under an Estimate/Order Form,
+Customer and Customer’s majority owned subsidiaries shall have the non-exclusive, worldwide, limited right to use the Services
+ordered by Customer under that Estimate/Order Form only, during the applicable period set forth in that Estimate/Order Form
+or SOW, solely for their internal business operations. All Users must comply with the Agreement and the applicable
+Estimate/Order Form, and Customer is responsible for its Users’ compliance with the Agreement and the applicable
+Estimate/Order Form. Customer’s majority owned subsidiaries shall have no right to use the Services ordered by Customer
+under other Estimates/Order Forms or SOW that do not include the NetSuite OneWorld Cloud Service. Customer acknowledges
+and agrees that if the Customer has ordered NetSuite OneWorld Cloud Service then:","NetSuite OneWorld Cloud Services. If Customer orders NetSuite OneWorld Cloud Service or has obtained the right to use the
+NetSuite Subsidiary Management (each a “Subsidiary Service” and collectively the “Subsidiary Services”), Customer and
+Customer’s majority owned subsidiaries shall have the non-exclusive, worldwide, limited right to use the Subsidiary Services
+ordered by Customer, during the applicable period set forth in the Estimate/Order Form or SOW, solely for their internal
+business operations. Customer is responsible for its Users’ compliance with the Agreement and the applicable Estimate/Order
+Form under which the Subsidiary Services were ordered.
+Customer acknowledges and agrees that if the Customer has obtained the rights to use the Subsidiary Services:
+i. the combined use of the Subsidiary Services by Customer and Customer’s majority owned subsidiaries must not exceed
+the quantities and usage limits described in the applicable Estimate/Order Form;",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,3bb39dfd-3740-4e75-9ab6-c3767fefaf1b,6,¿Qué cambio se produjo respecto a Redacción de la condición de activación entre la versión anterior y la versión nueva del documento?,"La condición para aplicar los acuerdos cambia de 'if the Customer has ordered NetSuite OneWorld Cloud Service then:' a 'if the Customer has obtained the rights to use the Subsidiary Services:'.
+
+Impacto descrito: La condición se alinea con el nuevo término 'Subsidiary Services' y cambia de 'ordenado' a 'obtenido el derecho a usar'.","NetSuite OneWorld Cloud Services. If Customer orders NetSuite OneWorld Cloud Service under an Estimate/Order Form,
+Customer and Customer’s majority owned subsidiaries shall have the non-exclusive, worldwide, limited right to use the Services
+ordered by Customer under that Estimate/Order Form only, during the applicable period set forth in that Estimate/Order Form
+or SOW, solely for their internal business operations. All Users must comply with the Agreement and the applicable
+Estimate/Order Form, and Customer is responsible for its Users’ compliance with the Agreement and the applicable
+Estimate/Order Form. Customer’s majority owned subsidiaries shall have no right to use the Services ordered by Customer
+under other Estimates/Order Forms or SOW that do not include the NetSuite OneWorld Cloud Service. Customer acknowledges
+and agrees that if the Customer has ordered NetSuite OneWorld Cloud Service then:","NetSuite OneWorld Cloud Services. If Customer orders NetSuite OneWorld Cloud Service or has obtained the right to use the
+NetSuite Subsidiary Management (each a “Subsidiary Service” and collectively the “Subsidiary Services”), Customer and
+Customer’s majority owned subsidiaries shall have the non-exclusive, worldwide, limited right to use the Subsidiary Services
+ordered by Customer, during the applicable period set forth in the Estimate/Order Form or SOW, solely for their internal
+business operations. Customer is responsible for its Users’ compliance with the Agreement and the applicable Estimate/Order
+Form under which the Subsidiary Services were ordered.
+Customer acknowledges and agrees that if the Customer has obtained the rights to use the Subsidiary Services:
+i. the combined use of the Subsidiary Services by Customer and Customer’s majority owned subsidiaries must not exceed
+the quantities and usage limits described in the applicable Estimate/Order Form;",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,3bb39dfd-3740-4e75-9ab6-c3767fefaf1b,7,¿Qué cambio se produjo respecto a Servicios para subsidiarias entre la versión anterior y la versión nueva del documento?,"En el fragmento anterior, el punto iv se refiere a 'Cloud Services'. En el fragmento nuevo, el punto iv se refiere a 'Subsidiary Services'.
+
+Impacto descrito: Cambia el tipo de servicios que Oracle proporcionará a las subsidiarias de propiedad mayoritaria del Cliente.","i. the combined use of the Cloud Services by Customer and Customer’s majority owned subsidiaries must not exceed the
+quantities and usage limits of the Cloud Services ordered and described in the applicable Estimate/Order Form;
+Cloud_NSGBU Main Terms of Service_v060124_US_ENG Page 2 of 8
+Oracle America, Inc.
+ii. Oracle will provision an environment for Customer and will not create additional environments for Customer’s majority
+owned subsidiaries and all content (including Personal Data and Customer Data) of Customer and Customer’s majority
+owned subsidiaries will reside in that same environment;
+iii. Customer and Customer’s majority owned subsidiaries may be able to access, view, use, create, modify, delete, and
+transfer each other’s content (including Personal Data and Customer Data) in that same environment;
+iv. Oracle will provide the Cloud Services to Customer’s majority owned subsidiaries pursuant to the standard capabilities","ii. Oracle will provision an environment for Customer and will not create additional environments for Customer’s majority
+Cloud_NSGBU Main Terms of Service_v061625_US_ENG Page 2 of 8
+Oracle America, Inc.
+owned subsidiaries and all content (including Personal Data and Customer Data) of Customer and Customer’s majority
+owned subsidiaries will reside in that same environment;
+iii. Customer and Customer’s majority owned subsidiaries may be able to access, view, use, create, modify, delete, and
+transfer each other’s content (including Personal Data and Customer Data) in that same environment;
+iv. Oracle will provide the Subsidiary Services to Customer’s majority owned subsidiaries pursuant to the standard
+capabilities and management and under the same Customer Support Identifier assigned to Customer; and
+v. Customer acknowledges and agrees that all rights and obligations under the Data Processing Agreement, including",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,3bb39dfd-3740-4e75-9ab6-c3767fefaf1b,8,¿Qué cambio se produjo respecto a Numeración de puntos entre la versión anterior y la versión nueva del documento?,"La numeración de los puntos cambia. El punto ii del fragmento anterior se convierte en el punto ii del fragmento nuevo, pero el contenido del antiguo punto i se elimina, desplazando la numeración del resto.
+
+Impacto descrito: Reorganización de la estructura de los puntos, con eliminación y adición de contenido.","i. the combined use of the Cloud Services by Customer and Customer’s majority owned subsidiaries must not exceed the
+quantities and usage limits of the Cloud Services ordered and described in the applicable Estimate/Order Form;
+Cloud_NSGBU Main Terms of Service_v060124_US_ENG Page 2 of 8
+Oracle America, Inc.
+ii. Oracle will provision an environment for Customer and will not create additional environments for Customer’s majority
+owned subsidiaries and all content (including Personal Data and Customer Data) of Customer and Customer’s majority
+owned subsidiaries will reside in that same environment;
+iii. Customer and Customer’s majority owned subsidiaries may be able to access, view, use, create, modify, delete, and
+transfer each other’s content (including Personal Data and Customer Data) in that same environment;
+iv. Oracle will provide the Cloud Services to Customer’s majority owned subsidiaries pursuant to the standard capabilities","ii. Oracle will provision an environment for Customer and will not create additional environments for Customer’s majority
+Cloud_NSGBU Main Terms of Service_v061625_US_ENG Page 2 of 8
+Oracle America, Inc.
+owned subsidiaries and all content (including Personal Data and Customer Data) of Customer and Customer’s majority
+owned subsidiaries will reside in that same environment;
+iii. Customer and Customer’s majority owned subsidiaries may be able to access, view, use, create, modify, delete, and
+transfer each other’s content (including Personal Data and Customer Data) in that same environment;
+iv. Oracle will provide the Subsidiary Services to Customer’s majority owned subsidiaries pursuant to the standard
+capabilities and management and under the same Customer Support Identifier assigned to Customer; and
+v. Customer acknowledges and agrees that all rights and obligations under the Data Processing Agreement, including",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,3bb39dfd-3740-4e75-9ab6-c3767fefaf1b,9,¿Qué cambio se produjo respecto a Derechos del Gobierno de EE. UU. entre la versión anterior y la versión nueva del documento?,"Se eliminó la cláusula completa que definía los derechos del Gobierno de EE. UU. sobre el Servicio en la Nube, incluyendo las disposiciones aplicables a agencias ejecutivas, del Departamento de Defensa, legislativas y judiciales.
+
+Impacto descrito: Desaparecen las condiciones específicas y el marco legal (FAR, DFARS) bajo el cual las agencias gubernamentales de EE. UU. adquieren derechos sobre el servicio y los datos técnicos.","2.14. U.S. Government Rights. The Cloud Service is a “commercial item” as that term is defined at FAR 2.101. If Customer
+or User is a US Federal Government (“Government”) Executive Agency (as defined in FAR 2.101), Oracle provides the Cloud
+Service, including any related software, technology, technical data, and/or professional services in accordance with the
+following: (a) if acquired by or on behalf of any Executive Agency (other than an agency within the Department of Defense
+(“DoD”), the Government acquires, in accordance with FAR 12.211 (Technical Data) and FAR 12.212 (Computer Software), only
+those rights in technical data and software customarily provided to the public as defined in the Agreement; or (b) if acquired by
+or on behalf of any Executive Agency within the DoD, the Government acquires, in accordance with DFARS 227.7202-3 (Rights
+in commercial computer software or commercial computer software documentation), only those rights in technical data and",,LOCALIZADA,SIN_EVIDENCIA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,3bb39dfd-3740-4e75-9ab6-c3767fefaf1b,10,¿Qué cambio se produjo respecto a Documento relevante para obligaciones y terminación entre la versión anterior y la versión nueva del documento?,"Se cambió la referencia de 'the relevant order' a 'the relevant Estimate/Order Form' en el contexto de las obligaciones de Oracle y su derecho a terminar.
+
+Impacto descrito: Se especifica el tipo de documento (Estimado/Formulario de Orden) que puede ser terminado si la devolución de Material afecta las obligaciones.","5.2. If the Provider believes or it is determined that any of the Material may have violated a third party’s intellectual property
+rights, the Provider may choose to either modify the Material to be non-infringing (while substantially preserving its utility or
+functionality) or obtain a license to allow for continued use, or if these alternatives are not commercially reasonable, the Provider
+may end the license for, and require return of, the applicable Material and refund any unused, prepaid fees the Recipient may
+Cloud_NSGBU Main Terms of Service_v060124_US_ENG Page 6 of 8
+Oracle America, Inc.
+have paid to the other party for such Material. If such return materially affects Oracle’s ability to meet obligations under the
+relevant order, then Oracle may, upon 30 days prior written notice, terminate the order. If such Material is third party technology
+and the terms of the third party license do not allow us to terminate the license, then Oracle may, upon 30 days prior written","5.2. If the Provider believes or it is determined that any of the Material may have violated a third party’s intellectual property
+rights, the Provider may choose to either modify the Material to be non-infringing (while substantially preserving its utility or
+functionality) or obtain a license to allow for continued use, or if these alternatives are not commercially reasonable, the Provider
+may end the license for, and require return of, the applicable Material and refund any unused, prepaid fees the Recipient may
+have paid to the other party for such Material. If such return materially affects Oracle’s ability to meet obligations under the
+relevant Estimate/Order Form, then Oracle may, upon 30 days prior written notice, terminate the Estimate/Order Form. If such
+Material is third party technology and the terms of the third party license do not allow us to terminate the license, then Oracle",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,ff72efd5-b89a-4b6c-a23c-93f29cb6a978,1,¿Qué cambio se produjo respecto a Fecha de última actualización entre la versión anterior y la versión nueva del documento?,"La fecha de última actualización cambió de 'February 17, 2024' a 'November 10, 2025'.
+
+Impacto descrito: Indica una actualización posterior del documento.","Viber Acceptable Use Policy
+[Last Updated: February 17, 2024]
+Viber allows and encourages users to share and express their thoughts and content in a
+safe environment, this Acceptable Use Policy (""AUP"") apply to all content made
+available through Viber, including without limitation through the Viber App, Viber API,
+Chatbot, Communities and Channels, Viber Pay Services, etc. all as governed and
+defined under the Viber Terms of Service, the Viber Developer Terms or Viber Pay
+Terms, as applicable (each separately or collectively shall be referred herein after as
+the “Terms”). This AUP is an integral part of our Terms which sets out specific rules for
+what content we allow on Viber.
+We would like Viber to be a safe and positive experience for everyone. As Viber cannot
+anticipate every situation that might come up, we reserve the right to decide, in our sole
+discretion, what content violates our policies and will not be permitted on the platform.","Viber Acceptable Use Policy
+Last Updated: November 10, 2025
+Viber allows and encourages users to share and express their thoughts and content in a
+safe environment, this Acceptable Use Policy (“AUP“) apply to all content made
+available through Viber, including without limitation through the Viber App, Viber API,
+Chatbot, Communities, Channels, Viber Payments Services, Viber Business Accounts,
+Viber Dating etc. all as governed and defined under the Viber Terms of
+Service, the Viber Developer Terms, the Viber Payments Services Terms, the Viber
+Business Accounts Terms and Conditions, and the Viber Dating Terms and
+Conditions, as applicable (each separately or collectively shall be referred herein after
+as the “Terms”). This AUP is an integral part of our Terms which sets out specific rules
+for what content we allow on Viber. Note that additional acceptable use and content
+policies and provisions outlined in Viber Business Accounts Terms and Conditions",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,ff72efd5-b89a-4b6c-a23c-93f29cb6a978,2,¿Qué cambio se produjo respecto a Términos legales de referencia entre la versión anterior y la versión nueva del documento?,"Se amplía la lista de términos legales bajo los que se rigen los servicios. Se añaden referencias específicas a 'the Viber Payments Services Terms, the Viber Business Accounts Terms and Conditions, and the Viber Dating Terms and Conditions'.
+
+Impacto descrito: Se especifican y añaden nuevos acuerdos legales que forman parte de los 'Terms'.","Viber Acceptable Use Policy
+[Last Updated: February 17, 2024]
+Viber allows and encourages users to share and express their thoughts and content in a
+safe environment, this Acceptable Use Policy (""AUP"") apply to all content made
+available through Viber, including without limitation through the Viber App, Viber API,
+Chatbot, Communities and Channels, Viber Pay Services, etc. all as governed and
+defined under the Viber Terms of Service, the Viber Developer Terms or Viber Pay
+Terms, as applicable (each separately or collectively shall be referred herein after as
+the “Terms”). This AUP is an integral part of our Terms which sets out specific rules for
+what content we allow on Viber.
+We would like Viber to be a safe and positive experience for everyone. As Viber cannot
+anticipate every situation that might come up, we reserve the right to decide, in our sole
+discretion, what content violates our policies and will not be permitted on the platform.","Viber Acceptable Use Policy
+Last Updated: November 10, 2025
+Viber allows and encourages users to share and express their thoughts and content in a
+safe environment, this Acceptable Use Policy (“AUP“) apply to all content made
+available through Viber, including without limitation through the Viber App, Viber API,
+Chatbot, Communities, Channels, Viber Payments Services, Viber Business Accounts,
+Viber Dating etc. all as governed and defined under the Viber Terms of
+Service, the Viber Developer Terms, the Viber Payments Services Terms, the Viber
+Business Accounts Terms and Conditions, and the Viber Dating Terms and
+Conditions, as applicable (each separately or collectively shall be referred herein after
+as the “Terms”). This AUP is an integral part of our Terms which sets out specific rules
+for what content we allow on Viber. Note that additional acceptable use and content
+policies and provisions outlined in Viber Business Accounts Terms and Conditions",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,ff72efd5-b89a-4b6c-a23c-93f29cb6a978,3,¿Qué cambio se produjo respecto a Prohibición de contenido comercial entre la versión anterior y la versión nueva del documento?,"En la versión anterior, la prohibición se refería a contenido comercial que 'viola' la Viber Advertising Policy. En la nueva versión, se refiere a contenido que 'es incompliant' con las cláusulas aplicables de dicha política, e incluye una referencia específica a las secciones sobre Contenido y Prácticas Prohibidas, y Contenido Restringido.
+
+Impacto descrito: El cambio especifica y posiblemente amplía el alcance de la prohibición al vincularla explícitamente a secciones concretas de la política y usar el término 'incompliant'.","You may not use the Services in order to distribute malware, virus software, root kits,
+password crackers, spyware, adware, key stroke capture programs and other programs
+that are normally used for malicious activity. Furthermore, the use of the Services to
+violate or interfere with the security or integrity of any network, computer or
+communications system, software, or device is also prohibited.
+We do not allow content which advertises any commercial endeavour (such as the
+advertisement of products or services), or otherwise involves commercial activity (e.g.,
+conducting raffles or contests, displaying sponsorship banners, or soliciting goods or
+services) which violates the Viber Advertising Policy.
+Respect Intellectual Property Rights of Others
+Viber initiated a process to report claims of third-party copyright, trademark, or other
+intellectual property infringement, if you infringe the intellectual property rights of","We do not allow content which advertises any commercial endeavour (such as the
+advertisement of products or services), or otherwise involves commercial activity (e.g.,
+conducting raffles or contests, displaying sponsorship banners, or selling, listing, or
+soliciting goods, products, or services) which is incompliant with the Viber Advertising
+Policy applicable clauses, including inter alia with sections on the Prohibited Content
+and Practices, and the Restricted Content.
+Respect Intellectual Property Rights of Others
+Viber initiated a process to report claims of third-party copyright, trademark, or other
+intellectual property infringement, if you infringe the intellectual property rights of
+others, we may take action with respect to your Account, including disabling or
+suspending your Account.
+The Viber Terms explicitly prohibit violation of intellectual property rights, this includes
+copyrights and trademarks. To report such infringement, go to the Reporting section.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,ff72efd5-b89a-4b6c-a23c-93f29cb6a978,4,¿Qué cambio se produjo respecto a Ejemplos de actividad comercial prohibida entre la versión anterior y la versión nueva del documento?,"La lista de ejemplos de actividad comercial en la nueva versión se amplía para incluir 'selling, listing, or soliciting goods, products, or services', mientras que la versión anterior solo mencionaba 'soliciting goods or services'.
+
+Impacto descrito: Se amplía el alcance de las actividades comerciales explícitamente mencionadas como parte del contenido prohibido.","You may not use the Services in order to distribute malware, virus software, root kits,
+password crackers, spyware, adware, key stroke capture programs and other programs
+that are normally used for malicious activity. Furthermore, the use of the Services to
+violate or interfere with the security or integrity of any network, computer or
+communications system, software, or device is also prohibited.
+We do not allow content which advertises any commercial endeavour (such as the
+advertisement of products or services), or otherwise involves commercial activity (e.g.,
+conducting raffles or contests, displaying sponsorship banners, or soliciting goods or
+services) which violates the Viber Advertising Policy.
+Respect Intellectual Property Rights of Others
+Viber initiated a process to report claims of third-party copyright, trademark, or other
+intellectual property infringement, if you infringe the intellectual property rights of","We do not allow content which advertises any commercial endeavour (such as the
+advertisement of products or services), or otherwise involves commercial activity (e.g.,
+conducting raffles or contests, displaying sponsorship banners, or selling, listing, or
+soliciting goods, products, or services) which is incompliant with the Viber Advertising
+Policy applicable clauses, including inter alia with sections on the Prohibited Content
+and Practices, and the Restricted Content.
+Respect Intellectual Property Rights of Others
+Viber initiated a process to report claims of third-party copyright, trademark, or other
+intellectual property infringement, if you infringe the intellectual property rights of
+others, we may take action with respect to your Account, including disabling or
+suspending your Account.
+The Viber Terms explicitly prohibit violation of intellectual property rights, this includes
+copyrights and trademarks. To report such infringement, go to the Reporting section.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,ff72efd5-b89a-4b6c-a23c-93f29cb6a978,5,¿Qué cambio se produjo respecto a Derecho de Viber a bloquear o suspender usuarios entre la versión anterior y la versión nueva del documento?,"En el fragmento nuevo, el derecho de Viber a bloquear o suspender a un usuario por informes manifiestamente infundados se amplía para incluir explícitamente los casos que 'constituyan un abuso del sistema de informes'.
+
+Impacto descrito: Se amplían los motivos para la suspensión o bloqueo más allá de los informes manifiestamente infundados para incluir el abuso del sistema.","We may remove the offending content, terminate or limit the visibility of your Account,
+or notify law enforcement. Viber may remove any Reported Content, at its sole
+discretion, if it finds it to be in breach of the AUP, Viber Terms or applicable law. We will
+make best efforts to notify the parties of our decision, however if we were not able to do
+so, you may appeal or contact our support.
+Viber further reserves the right to block or suspend a user from using its Services or the
+reporting feature if it determines that such user frequently submits reports or
+complaints that Viber has determined are manifestly unfounded.
+Intellectual Property Infringement Reporting
+Viber has adopted the following procedures to respond to alleged copyright
+infringement in accordance with the Digital Millennium Copyright Act, among other
+copyright regulations (""Copyright Reporting"" or ""Copyright Claim""). You can mail a
+complete Copyright Claim to Viber copyright agent (“Designated Agent”):","Viber further reserves the right to block or suspend a user from using its Services or the
+reporting feature if it determines that such user frequently submits reports or
+complaints that Viber has determined are manifestly unfounded, or otherwise
+constitute an abuse of the reporting system.
+Abuse may include, for example:
+• Submitting large volumes of reports with no factual basis or obvious intent to
+harass other users.
+• Repeatedly flagging lawful or clearly non-violating content despite prior
+clarification.
+• Using the reporting function to suppress legitimate opinions, political views, or
+competition.
+• Coordinated or automated (“bot-like”) submissions designed to overwhelm
+moderation tools.
+When evaluating whether a user’s conduct constitutes abuse, Viber may consider
+factors such as the number and proportion of unfounded reports within a defined
+period, the user’s intent or pattern of misuse, and any prior warnings.
+Intellectual Property Infringement Reporting",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,ff72efd5-b89a-4b6c-a23c-93f29cb6a978,6,¿Qué cambio se produjo respecto a Definición de abuso del sistema de informes entre la versión anterior y la versión nueva del documento?,"El fragmento nuevo añade una lista de ejemplos de lo que puede constituir abuso del sistema de informes, como envío masivo de informes sin base fáctica, denuncia repetida de contenido lícito, uso para suprimir opiniones legítimas o envíos coordinados/automatizados.
+
+Impacto descrito: Se especifican y concretan los comportamientos que Viber puede considerar como abuso del sistema de informes.","We may remove the offending content, terminate or limit the visibility of your Account,
+or notify law enforcement. Viber may remove any Reported Content, at its sole
+discretion, if it finds it to be in breach of the AUP, Viber Terms or applicable law. We will
+make best efforts to notify the parties of our decision, however if we were not able to do
+so, you may appeal or contact our support.
+Viber further reserves the right to block or suspend a user from using its Services or the
+reporting feature if it determines that such user frequently submits reports or
+complaints that Viber has determined are manifestly unfounded.
+Intellectual Property Infringement Reporting
+Viber has adopted the following procedures to respond to alleged copyright
+infringement in accordance with the Digital Millennium Copyright Act, among other
+copyright regulations (""Copyright Reporting"" or ""Copyright Claim""). You can mail a
+complete Copyright Claim to Viber copyright agent (“Designated Agent”):","Viber further reserves the right to block or suspend a user from using its Services or the
+reporting feature if it determines that such user frequently submits reports or
+complaints that Viber has determined are manifestly unfounded, or otherwise
+constitute an abuse of the reporting system.
+Abuse may include, for example:
+• Submitting large volumes of reports with no factual basis or obvious intent to
+harass other users.
+• Repeatedly flagging lawful or clearly non-violating content despite prior
+clarification.
+• Using the reporting function to suppress legitimate opinions, political views, or
+competition.
+• Coordinated or automated (“bot-like”) submissions designed to overwhelm
+moderation tools.
+When evaluating whether a user’s conduct constitutes abuse, Viber may consider
+factors such as the number and proportion of unfounded reports within a defined
+period, the user’s intent or pattern of misuse, and any prior warnings.
+Intellectual Property Infringement Reporting",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,ff72efd5-b89a-4b6c-a23c-93f29cb6a978,7,¿Qué cambio se produjo respecto a Identificación de versiones de la política entre la versión anterior y la versión nueva del documento?,"El fragmento nuevo añade las líneas 'Current Viber Acceptable Use Policy November 2025' y 'Previous Viber Acceptable Use Policy March 2025' al final del texto.
+
+Impacto descrito: Se añade una identificación explícita de la versión actual y anterior de la política de uso aceptable.","bring a claim for breach of contract in accordance with section 18 (""Arbitration, Class-
+Action Waiver"") of Viber's Terms of Service.
+DSA-related inquires
+You may contact us at our Support portal (https://vb.me/ContactUs) or at
+dsa@viber.com regarding any question relating to our compliance with obligations of
+the Regulation (EU) 2022/2065 of the European Parliament and of the Council of 19
+October 2022 on a Single Market For Digital Services and amending Directive
+2000/31/EC (“EU Digital Services Act”).","bring a claim for breach of contract in accordance with section 18 (""Arbitration, Class-
+Action Waiver"") of Viber's Terms of Service.
+DSA-related inquires
+You may contact us at our Support portal (https://vb.me/ContactUs) or at
+dsa@viber.com regarding any question relating to our compliance with obligations of
+the Regulation (EU) 2022/2065 of the European Parliament and of the Council of 19
+October 2022 on a Single Market For Digital Services and amending Directive
+2000/31/EC (“EU Digital Services Act”).
+Current Viber Acceptable Use Policy November 2025
+Previous Viber Acceptable Use Policy March 2025",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,ff72efd5-b89a-4b6c-a23c-93f29cb6a978,8,¿Qué facultad se reserva Viber para decidir qué contenido incumple sus políticas?,"Viber se reserva el derecho de determinar, a su exclusiva discreción, qué contenido infringe sus políticas y no será permitido en la plataforma, debido a que no puede anticipar todas las situaciones posibles.","As Viber cannot anticipate every situation that might come up, we reserve the right to decide, in our sole discretion, what content violates our policies and will not be permitted on the platform.","As Viber cannot anticipate every situation that might come up, we reserve the right to decide, in our sole discretion, what content violates our policies and will not be permitted on the platform.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,ff72efd5-b89a-4b6c-a23c-93f29cb6a978,9,¿Cuándo entran en vigor las modificaciones de la política de uso aceptable de Viber?,Las modificaciones de la política de uso aceptable entran en vigor cuando Viber publica la versión modificada de la política en su sitio web.,Such changes shall be effective upon the publication of the amended AUP on our website.,Such changes shall be effective upon the publication of the amended AUP on our website.,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,ff72efd5-b89a-4b6c-a23c-93f29cb6a978,10,¿Qué implica continuar utilizando los servicios de Viber después de una modificación de sus políticas?,La continuidad en el uso de los servicios después de las modificaciones constituye el consentimiento del usuario a los cambios y su aceptación de quedar sujeto a ellos.,"Your continued use of our Services following such revisions, constitutes your consent to such changes and you agree to be bound by them.","Your continued use of our Services following such revisions, constitutes your consent to such changes and you agree to be bound by them.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,779a29aa-a770-40ff-8feb-911a15a4191e,1,¿Qué cambio se produjo respecto a Fecha de entrada en vigor del Acuerdo entre la versión anterior y la versión nueva del documento?,"La fecha de entrada en vigor cambia de 'October 15, 2024' a 'August 17, 2026'.
+
+Impacto descrito: El acuerdo se hace efectivo en una fecha posterior.","Atlassian Customer Agreement
+Effective starting: October 15, 2024
+This Agreement is between Customer and Atlassian. “Customer” means the entity on behalf of which this Agreement is accepted or, if that
+does not apply, the individual accepting this Agreement. “Atlassian” means the Atlassian entity that owns or operates the Products that
+Customer uses or accesses listed at https://www.atlassian.com/legal/product-terms.
+If you (the person accepting this Agreement) are accepting this Agreement on behalf of your employer or another entity, you agree that:
+(i) you have full legal authority to bind your employer or such entity to this Agreement, and (ii) you agree to this Agreement on behalf of
+your employer or such entity.
+If you are accepting this Agreement using an email address from your employer or another entity, then: (i) you will be deemed to represent
+that party, (ii) your acceptance of this Agreement will bind your employer or that entity to these terms, and (iii) the word “you” or","Atlassian Customer Agreement
+Effective starting: August 17, 2026
+This Agreement is between Customer and Atlassian. “Customer” means the entity on behalf of which this Agreement is accepted or, if that
+does not apply, the individual accepting this Agreement. “Atlassian” means the Atlassian entity that owns or operates the Products that
+Customer uses or accesses listed at https://www.atlassian.com/legal/product-terms.
+If you (the person accepting this Agreement) are accepting this Agreement on behalf of your employer or another entity, you agree that:
+(i) you have full legal authority to bind your employer or such entity to this Agreement, and (ii) you agree to this Agreement on behalf of
+your employer or such entity.
+If you are accepting this Agreement using an email address from your employer or another entity, then: (i) you will be deemed to represent
+that party, (ii) your acceptance of this Agreement will bind your employer or that entity to these terms, and (iii) the word “you” or",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,779a29aa-a770-40ff-8feb-911a15a4191e,2,¿Qué cambio se produjo respecto a Base legal para el procesamiento de Datos del Cliente entre la versión anterior y la versión nueva del documento?,"El propósito del procesamiento de Datos del Cliente por parte de Atlassian ya no se define como 'para proporcionar los Productos en la Nube y los Servicios de Soporte o Asesoramiento relacionados de acuerdo con este Acuerdo', sino que se remite a 'la Sección 6 (Propósitos del Procesamiento) del Anexo 1 del DPA'.
+
+Impacto descrito: La base legal y los propósitos específicos del procesamiento de datos se trasladan a un documento separado (DPA - Acuerdo de Procesamiento de Datos).","4.1. Customer Data. Atlassian may process Customer Data to provide the Cloud Products and related Support or Advisory Services in
+accordance with this Agreement.","4.1. Customer Data. Atlassian may process Customer Data as specified in Section 6 (Purposes of the Processing) of Schedule 1 of the DPA.
+Atlassian Customer Agreement 1",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,779a29aa-a770-40ff-8feb-911a15a4191e,3,¿Qué cambio se produjo respecto a Alcance del Programa de Seguridad entre la versión anterior y la versión nueva del documento?,"El objeto de protección del programa de seguridad se amplía de 'Customer Data' a 'Customer Data and Customer Materials'.
+
+Impacto descrito: Las medidas de seguridad ahora también están diseñadas para proteger los 'Materiales del Cliente', además de los 'Datos del Cliente'.","4.2. Security Program. Atlassian has implemented and will maintain an information security program that uses appropriate physical,
+technical and organizational measures designed to protect Customer Data from unauthorized access, destruction, use, modification or
+disclosure, as described in its Security Measures. Atlassian will also maintain a compliance program that includes independent third-party
+audits and certifications, as described in its Security Measures. Further information about Atlassian’s security program is available on the
+Atlassian Trust Center at https://www.atlassian.com/trust, as updated from time to time.
+Atlassian Customer Agreement 1
+October 2024 version","4.2. Security Program. Atlassian has implemented and will maintain an information security program that uses appropriate physical,
+technical and organizational measures designed to protect Customer Data and Customer Materials from unauthorized access, destruction,
+use, modification or disclosure, as described in its Security Measures. Atlassian will also maintain a compliance program that includes
+independent third-party audits and certifications, as described in its Security Measures. Further information about Atlassian’s security
+program is available on the Atlassian Trust Center at https://www.atlassian.com/trust, as updated from time to time.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,779a29aa-a770-40ff-8feb-911a15a4191e,4,¿Qué cambio se produjo respecto a Referencia a Customer Data y Customer Materials entre la versión anterior y la versión nueva del documento?,"Se añaden referencias específicas a las secciones que rigen el uso de Customer Data (Sección 4.1) y Customer Materials (Sección 8).
+
+Impacto descrito: Se precisan las bases contractuales para el uso de Customer Data y Customer Materials por parte de Atlassian.","6.1. Disclosures and Rights. Customer must ensure it has made all disclosures and obtained all rights and consents necessary for Atlassian
+to use Customer Data and Customer Materials to provide the Cloud Products, Support or Advisory Services.","6.1. Disclosures and Rights. Customer must ensure it has made all disclosures and obtained all rights and consents necessary for Atlassian
+to use Customer Data as specified in Section 4.1 (Customer Data) and Customer Materials as specified in Section 8 (Support and Advisory
+Services).",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,779a29aa-a770-40ff-8feb-911a15a4191e,5,¿Qué cambio se produjo respecto a Acceso a datos de Productos de Terceros entre la versión anterior y la versión nueva del documento?,"Se añade la frase: 'Likewise, such use of Third-Party Products may entail access to Third-Party Product data by Atlassian.'
+
+Impacto descrito: Se introduce explícitamente la posibilidad de que Atlassian acceda a datos de los Productos de Terceros como consecuencia de su uso.","7.2. Third-Party Products. Customer may choose to use the Products with third-party platforms, apps, add-ons, services or products,
+including offerings made available through the Atlassian Marketplace (“Third-Party Products”). Use of such Third-Party Products with the
+Products may require access to Customer Data and other data by the third-party provider, which, for Cloud Products Atlassian will permit on
+Customer’s behalf if Customer has enabled that Third-Party Product. Customer’s use of Third-Party Products is subject to the relevant
+provider’s terms of use, not this Agreement. Atlassian does not control and has no liability for Third-Party Products.","7.2. Third-Party Products. Customer may choose to use the Products with third-party platforms, apps, add-ons, services or products,
+including offerings made available through the Atlassian Marketplace (“Third-Party Products”). Use of such Third-Party Products with the
+Products may require access to Customer Data and other data by the third-party provider, which, for Cloud Products Atlassian will permit on
+Customer’s behalf if Customer has enabled that Third-Party Product. Likewise, such use of Third-Party Products may entail access to Third-
+Party Product data by Atlassian. Customer’s use of Third-Party Products is subject to the relevant provider’s terms of use, not this Agreement,
+but data sent from the Third-Party Product to Customer’s Atlassian account is subject to this Agreement. Atlassian does not control and has
+no liability for Third-Party Products. Atlassian makes no warranty that the Products will, or will continue to, connect or interoperate with any
+Third-Party Product.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,779a29aa-a770-40ff-8feb-911a15a4191e,6,¿Qué cambio se produjo respecto a Régimen aplicable a datos enviados desde Productos de Terceros entre la versión anterior y la versión nueva del documento?,"Se añade la cláusula: 'but data sent from the Third-Party Product to Customer’s Atlassian account is subject to this Agreement.'
+
+Impacto descrito: Se establece que los datos enviados desde un Producto de Terceros a la cuenta de Atlassian del Cliente están sujetos a este Acuerdo, no solo a los términos del proveedor externo.","7.2. Third-Party Products. Customer may choose to use the Products with third-party platforms, apps, add-ons, services or products,
+including offerings made available through the Atlassian Marketplace (“Third-Party Products”). Use of such Third-Party Products with the
+Products may require access to Customer Data and other data by the third-party provider, which, for Cloud Products Atlassian will permit on
+Customer’s behalf if Customer has enabled that Third-Party Product. Customer’s use of Third-Party Products is subject to the relevant
+provider’s terms of use, not this Agreement. Atlassian does not control and has no liability for Third-Party Products.","7.2. Third-Party Products. Customer may choose to use the Products with third-party platforms, apps, add-ons, services or products,
+including offerings made available through the Atlassian Marketplace (“Third-Party Products”). Use of such Third-Party Products with the
+Products may require access to Customer Data and other data by the third-party provider, which, for Cloud Products Atlassian will permit on
+Customer’s behalf if Customer has enabled that Third-Party Product. Likewise, such use of Third-Party Products may entail access to Third-
+Party Product data by Atlassian. Customer’s use of Third-Party Products is subject to the relevant provider’s terms of use, not this Agreement,
+but data sent from the Third-Party Product to Customer’s Atlassian account is subject to this Agreement. Atlassian does not control and has
+no liability for Third-Party Products. Atlassian makes no warranty that the Products will, or will continue to, connect or interoperate with any
+Third-Party Product.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,779a29aa-a770-40ff-8feb-911a15a4191e,7,¿Qué cambio se produjo respecto a Garantía sobre interoperabilidad con Productos de Terceros entre la versión anterior y la versión nueva del documento?,"Se añade la frase: 'Atlassian makes no warranty that the Products will, or will continue to, connect or interoperate with any Third-Party Product.'
+
+Impacto descrito: Se declara explícitamente la ausencia de garantía sobre la conexión o interoperabilidad actual o futura con Productos de Terceros.","7.2. Third-Party Products. Customer may choose to use the Products with third-party platforms, apps, add-ons, services or products,
+including offerings made available through the Atlassian Marketplace (“Third-Party Products”). Use of such Third-Party Products with the
+Products may require access to Customer Data and other data by the third-party provider, which, for Cloud Products Atlassian will permit on
+Customer’s behalf if Customer has enabled that Third-Party Product. Customer’s use of Third-Party Products is subject to the relevant
+provider’s terms of use, not this Agreement. Atlassian does not control and has no liability for Third-Party Products.","7.2. Third-Party Products. Customer may choose to use the Products with third-party platforms, apps, add-ons, services or products,
+including offerings made available through the Atlassian Marketplace (“Third-Party Products”). Use of such Third-Party Products with the
+Products may require access to Customer Data and other data by the third-party provider, which, for Cloud Products Atlassian will permit on
+Customer’s behalf if Customer has enabled that Third-Party Product. Likewise, such use of Third-Party Products may entail access to Third-
+Party Product data by Atlassian. Customer’s use of Third-Party Products is subject to the relevant provider’s terms of use, not this Agreement,
+but data sent from the Third-Party Product to Customer’s Atlassian account is subject to this Agreement. Atlassian does not control and has
+no liability for Third-Party Products. Atlassian makes no warranty that the Products will, or will continue to, connect or interoperate with any
+Third-Party Product.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,779a29aa-a770-40ff-8feb-911a15a4191e,8,¿Qué cambio se produjo respecto a Condiciones de renovación entre la versión anterior y la versión nueva del documento?,"En el inciso (c), la frase 'if Customer’s prior Subscription was for a period less than twelve (12) months' fue cambiada a 'if Customer’s prior Subscription Term was for a period less than twelve (12) months'.
+
+Impacto descrito: Se especifica que el período se refiere al 'Subscription Term' anterior, no a una 'Subscription' genérica.","10.1. Fees.
+Atlassian Customer Agreement 2
+October 2024 version
+(a) Direct Purchases. If Customer purchases directly from Atlassian, fees and any payment terms are specified in Customer’s Order with
+Atlassian.
+(b) Resellers. If Customer purchases through a Reseller, Customer must pay all applicable amounts directly to the Reseller, and Customer’s
+order details (e.g., Products and Scope of Use) will be specified in the Order placed by the Reseller with Atlassian on Customer’s behalf.
+(c) Renewals. Unless otherwise specified in an Order and subject to the Product, Support or Advisory Services continuing to be generally
+available, a Subscription Term will automatically renew at Atlassian’s then current rates for: (i) if Customer’s prior Subscription was for a
+period less than twelve (12) months, another Subscription Term of a period equal to Customer’s prior Subscription Term, or (ii) if Customer’s","10.1. Fees.
+(a) Direct Purchases. If Customer purchases directly from Atlassian, fees and any payment terms are specified in Customer’s Order with
+Atlassian.
+(b) Resellers. If Customer purchases through a Reseller, Customer must pay all applicable amounts directly to the Reseller, and Customer’s
+order details (e.g., Products and Scope of Use) will be specified in the Order placed by the Reseller with Atlassian on Customer’s behalf.
+(c) Renewals. Unless otherwise specified in an Order and subject to the Product, Support or Advisory Services continuing to be generally
+available, a Subscription Term will automatically renew at Atlassian’s then current rates for: (i) if Customer’s prior Subscription Term was for
+a period less than twelve (12) months, another Subscription Term of a period equal to Customer’s prior Subscription Term, or (ii) if Customer’s
+prior Subscription Term was for twelve (12) months or more, twelve (12) months. Either party may elect not to renew a Subscription Term",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,779a29aa-a770-40ff-8feb-911a15a4191e,9,¿Qué cambio se produjo respecto a Condición de concesión de derechos de propiedad intelectual entre la versión anterior y la versión nueva del documento?,"La frase 'expressly set out' fue cambiada a 'expressly specified'.
+
+Impacto descrito: Cambio en la redacción de la condición que delimita la concesión de derechos de propiedad intelectual.","13. Ownership. Except as expressly set out in this Agreement, neither party grants the other any rights or licenses to its intellectual property
+under this Agreement. As between the parties, Customer owns all intellectual property and other rights in Customer Data and Customer
+Materials provided to Atlassian or used with the Products. Atlassian and its licensors retain all intellectual property and other rights in the
+Products, any Support and Advisory Services deliverables and related source code, Atlassian technology, templates, formats and dashboards,
+including any modifications or improvements.","13. Ownership. Except as expressly specified in this Agreement, neither party grants the other any rights or licenses to its intellectual
+property under this Agreement. As between the parties, Customer owns all intellectual property and other rights in Customer Data and
+Customer Materials provided to Atlassian or used with the Products. Atlassian and its licensors retain all intellectual property and other rights
+in the Products, any Support and Advisory Services deliverables and related source code, Atlassian technology, templates, formats and
+dashboards, including any modifications or improvements.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,779a29aa-a770-40ff-8feb-911a15a4191e,10,¿Qué cambio se produjo respecto a Obligación del Cliente en los procedimientos de indemnización por propiedad intelectual entre la versión anterior y la versión nueva del documento?,"Se agregó el destinatario 'Atlassian' después de 'providing' en la lista de condiciones.
+
+Impacto descrito: Se especifica explícitamente que la provisión de los elementos (a), (b) y (c) debe ser hecha por el Cliente a Atlassian.","15.2. Procedures. Atlassian’s obligations in Section 15.1 (IP Indemnification) are subject to Customer providing: (a) sufficient notice of the
+Infringement Claim so as to not prejudice Atlassian’s defense of the Infringement Claim, (b) the exclusive right to control and direct the
+investigation, defense and settlement of the Infringement Claim, and (c) all reasonably requested cooperation, at Atlassian’s expense for
+reasonable out-of-pocket expenses. Customer may participate in the defense of an Infringement Claim with its own counsel at its own
+expense.","15.2. Procedures. Atlassian’s obligations in Section 15.1 (IP Indemnification) are subject to Customer providing Atlassian: (a) sufficient
+notice of the Infringement Claim so as to not prejudice Atlassian’s defense of the Infringement Claim, (b) the exclusive right to control and
+direct the investigation, defense and settlement of the Infringement Claim, and (c) all reasonably requested cooperation, at Atlassian’s
+Atlassian Customer Agreement 4
+expense for reasonable out-of-pocket expenses. Customer may participate in the defense of an Infringement Claim with its own counsel at
+its own expense.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c58f8da2-dc34-4642-b26a-9fa3c6a17da8,1,¿Qué cambio se produjo respecto a Procedimiento de terminación entre la versión anterior y la versión nueva del documento?,"En la versión anterior, el usuario podía terminar el servicio enviando un correo electrónico a 'service@exasol.com'. En la nueva versión, este método es reemplazado por 'opening a support case from the WEB GUI and requesting termination'.
+
+Impacto descrito: Cambia el procedimiento formal requerido para que el usuario solicite la terminación del servicio.","3.2 Termination by You. You may terminate the Service by providing either a physical mail to Exasol at Neumeyerstrasse 22-26, 90411
+Nuremberg, Germany, or an electronic mail to service@exasol.com. Fees are non-refundable. Termination will be effective the business day
+after notice is sent to Us.","3.2 Termination by You. You may terminate the Service by providing either a physical mail to Exasol at Neumeyerstrasse 22-26, 90411
+Nuremberg, Germany, or opening a support case from the WEB GUI and requesting termination. Fees are non-refundable. Termination will
+be effective the business day after notice is sent to Us.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c58f8da2-dc34-4642-b26a-9fa3c6a17da8,2,¿Qué cambio se produjo respecto a Conectivo lógico en la lista de jurisdicciones entre la versión anterior y la versión nueva del documento?,"Al final del fragmento nuevo (después de 'CIS Region');') se añade la conjunción 'or' antes de la opción para Suiza, y se añade otra 'or' al final de la cláusula sobre Suiza. Esto no está presente en el fragmento anterior.
+
+Impacto descrito: Estructura más clara de la lista de opciones de jurisdicción como alternativas mutuamente excluyentes.","11.5 Governing Law. This Agreement is governed by the laws of:
+TERMS_OF_SERVICE_SAAS_EN_02_2022 4 | 5
+The Federal Republic of Germany shall apply without regard to the UN Convention on the International Sale of Goods (CISG) and the place of
+performance and legal venue for any dispute in connection with Agreement is Nuremberg, Germany, if Customer is located in Europe
+(Germany, Austria, Nordics, France, Spain, Italy, Benelux etc.) except for the UK and Switzerland; or if Customer is located in the
+Commonwealth of Independent States (Azerbaijan, Armenia, Belarus, Kazakhstan, Kyrgyzstan, Moldova, Russia, Tajikistan, Turkmenistan,
+Uzbekistan, and Ukraine, together the “CIS Region”);
+Switzerland shall apply without regard to the UN Convention on the International Sale of Goods (CISG) and the place of performance and
+legal venue for any dispute in connection with this Agreement is Zurich 1, if Customer is located in Switzerland;","11.5 Governing Law. This Agreement is governed by the laws of:
+Terms_of_Service_SaaS_EN_01_2023 4 | 5
+the Federal Republic of Germany without regard to the UN Convention on the International Sale of Goods (CISG) and the place of
+performance and legal venue for any dispute in connection with Agreement is Nuremberg, Germany, if Customer is located in Europe
+(Germany, Austria, Nordics, France, Spain, Italy, Benelux etc.) except for the UK and Switzerland; or if Customer is located in the
+Commonwealth of Independent States (Azerbaijan, Armenia, Belarus, Kazakhstan, Kyrgyzstan, Moldova, Russia, Tajikistan, Turkmenistan,
+Uzbekistan, and Ukraine, together the “CIS Region”); or
+Switzerland without regard to the UN Convention on the International Sale of Goods (CISG) and the place of performance and legal venue
+for any dispute in connection with this Agreement is Zurich 1, if Customer is located in Switzerland; or",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c58f8da2-dc34-4642-b26a-9fa3c6a17da8,3,"¿Qué cambio se produjo respecto a Ley aplicable para el Estado de Georgia, EE.UU. entre la versión anterior y la versión nueva del documento?","En el fragmento anterior, la ley aplicable se introduce con 'The State of Georgia/US, excluding the conflicts-of-laws principles thereof shall apply'. En el fragmento nuevo, se cambia a 'the State of Georgia/US, excluding the conflicts-of-laws principles thereof and'.
+
+Impacto descrito: Cambia la estructura gramatical, conectando la exclusión de los principios de conflicto de leyes directamente con la cláusula de jurisdicción exclusiva que sigue, en lugar de con la declaración de la ley aplicable. El significado legal (aplicación de la ley de Georgia excluyendo sus principios de conflicto de leyes) parece mantenerse.","England and Wales shall apply without regard to the UN Convention on the International Sale of Goods (CISG) and the courts of England and
+Wales shall have exclusive jurisdiction to settle any dispute or claim arising out of or in connection with this Agreement or its subject matter,
+if Customer is located in the UK, Middle East or Africa; or
+The State of Georgia/US, excluding the conflicts-of-laws principles thereof shall apply and the federal courts located in and/or having
+jurisdiction over the City of Atlanta, Georgia, County of Fulton, shall have exclusive jurisdiction to settle any dispute or claim arising out of or
+in connection with the Agreement or its subject matter or formation, if Customer is located in the United States of America or the rest of the
+world (Asia, Australia, Canada, South-and Central America) except for Europe (including UK), the CIS Region, Middle East, and Africa.","England and Wales without regard to the UN Convention on the International Sale of Goods (CISG) and the courts of England and Wales
+shall have exclusive jurisdiction to settle any dispute or claim arising out of or in connection with this Agreement or its subject matter, if
+Customer is located in the UK, Middle East or Africa; or
+the State of Georgia/US, excluding the conflicts-of-laws principles thereof and the federal courts located in and/or having jurisdiction over
+the City of Atlanta, Georgia, County of Fulton, shall have exclusive jurisdiction to settle any dispute or claim arising out of or in connection
+with the Agreement or its subject matter or formation, if Customer is located in the United States of America or the rest of the world (Asia,
+Australia, Canada, South-and Central America) except for Europe (including UK), the CIS Region, Middle East, and Africa.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c58f8da2-dc34-4642-b26a-9fa3c6a17da8,4,¿Qué indicación presenta Exasol antes de que el usuario acepte sus términos de servicio?,Exasol indica expresamente que el usuario debe leer cuidadosamente los términos de servicio antes de aceptar el acuerdo.,TERMS OF SERVICE IMPORTANT: READ THIS TERMS OF SERVICE (“Agreement”) CAREFULLY BEFORE ACCEPTING THIS AGREEMENT BELOW.,TERMS OF SERVICE IMPORTANT: READ THIS TERMS OF SERVICE (“Agreement”) CAREFULLY BEFORE ACCEPTING THIS AGREEMENT BELOW.,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c58f8da2-dc34-4642-b26a-9fa3c6a17da8,5,¿Quiénes son las partes que intervienen en el acuerdo de términos de servicio de Exasol?,"El acuerdo se establece entre Exasol AG y la persona que acepta sus condiciones, actuando en nombre propio o en representación de una entidad empresarial.","This Agreement is by and between Exasol AG, Neumeyerstraße 22-26, 90411 Nuremberg, Germany, (“Exasol”) and you, on behalf of yourself and any business entity for whom you are acting (collectively “You” or “Your”).","This Agreement is by and between Exasol AG, Neumeyerstraße 22-26, 90411 Nuremberg, Germany, (“Exasol”) and you, on behalf of yourself and any business entity for whom you are acting (collectively “You” or “Your”).",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c58f8da2-dc34-4642-b26a-9fa3c6a17da8,6,¿Qué efecto tiene seleccionar el botón de aceptación de los términos de servicio de Exasol?,"Al seleccionar el botón de aceptación, el usuario manifiesta expresamente su consentimiento y acepta quedar legalmente vinculado por los términos y condiciones del acuerdo, tanto en nombre propio como en representación de la entidad para la que actúe.","BY CLICKING the “I AGREE TO THE TERMS OF SERVICE” button, You, on behalf of yourself and any business entity for whom You are acting, expressly consent and agree to be legally bound by all of the terms and conditions of this Agreement.","BY CLICKING the “I AGREE TO THE TERMS OF SERVICE” button, You, on behalf of yourself and any business entity for whom You are acting, expressly consent and agree to be legally bound by all of the terms and conditions of this Agreement.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c58f8da2-dc34-4642-b26a-9fa3c6a17da8,7,¿Qué establece Exasol cuando el usuario no acepta todas las condiciones del acuerdo?,"Si el usuario no está de acuerdo con todos los términos y condiciones, no debe seleccionar el botón de aceptación y no puede utilizar el servicio.","If You do not agree to all of the terms and conditions of this Agreement, (1) You should NOT click the “I AGREE TO THE TERMS OF SERVICE” button, and (2) You may not use the SERVICE (“SERVICE”).","If You do not agree to all of the terms and conditions of this Agreement, (1) You should NOT click the “I AGREE TO THE TERMS OF SERVICE” button, and (2) You may not use the SERVICE (“SERVICE”).",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c58f8da2-dc34-4642-b26a-9fa3c6a17da8,8,¿Qué operaciones puede realizar Exasol a través de sus empresas afiliadas?,"Exasol establece que puede proporcionar el servicio, emitir créditos y facturar al cliente a través de cualquiera de sus empresas afiliadas.","EXASOL MAY PROVIDE THE SERVICE, ISSUE CREDITS, AND INVOICE YOU FROM ANY OF ITS AFFILIATES.","EXASOL MAY PROVIDE THE SERVICE, ISSUE CREDITS, AND INVOICE YOU FROM ANY OF ITS AFFILIATES.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c58f8da2-dc34-4642-b26a-9fa3c6a17da8,9,¿Qué debe declarar una persona que acepta el acuerdo de Exasol en representación de una empresa?,La persona que acepta el acuerdo en representación de una entidad empresarial declara que cuenta con la autorización de dicha entidad para aceptar los términos y condiciones en su nombre.,THE INDIVIDUAL ACCEPTING THIS AGREEMENT FOR A BUSINESS ENTITY AFFIRMS THAT HE OR SHE HAS BEEN AUTHORIZED BY THE BUSINESS ENTITY TO ACCEPT THE TERMS AND CONDITIONS OF THIS AGREEMENT ON ITS BEHALF.,THE INDIVIDUAL ACCEPTING THIS AGREEMENT FOR A BUSINESS ENTITY AFFIRMS THAT HE OR SHE HAS BEEN AUTHORIZED BY THE BUSINESS ENTITY TO ACCEPT THE TERMS AND CONDITIONS OF THIS AGREEMENT ON ITS BEHALF.,LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c58f8da2-dc34-4642-b26a-9fa3c6a17da8,10,¿Cómo se aplican los términos de servicio de Exasol cuando existe un acuerdo escrito independiente?,"Cuando el usuario y Exasol han celebrado un acuerdo escrito separado para el servicio, los términos generales continúan siendo aplicables, salvo que se excluyan expresamente.","If You and Exasol have entered into a separate, written agreement for the Service, then the terms of this Agreement shall apply, unless explicitly excluded.","If You and Exasol have entered into a separate, written agreement for the Service, then the terms of this Agreement shall apply, unless explicitly excluded.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,24c8d00a-9499-49f6-ab87-316968c969df,1,¿Qué cambio se produjo respecto a Definición de Cloud Services entre la versión anterior y la versión nueva del documento?,"En la condición de uso, se cambia 'under a free trial or free subscription tier' por 'under a trial or preview'.
+
+Impacto descrito: Se elimina la referencia específica a un 'nivel de suscripción gratuito' y se sustituye por términos más genéricos ('trial or preview'), lo que podría ampliar o modificar las condiciones bajo las cuales el cliente puede usar los servicios.","1. Definitions:
+“Account Information” means information about Customer provided by or for Customer or its Authorized Users to Kong
+in connection with the creation, administration or support of Customer’s account with Kong. For example, Account
+Information includes names, usernames, phone numbers, email addresses and billing information associated with
+Customer’s account with Kong.
+“Cloud Services” means the Kong-hosted software-as-a-service products and services that Kong makes generally
+available and that are purchased by Customer for use under an Order Form or used by Customer under a free trial or free
+subscription tier.
+“Customer Content” means data and information submitted by or for Customer to the Cloud Services. Customer
+Content does not include Account Information or Usage Data.
+“Customer Network Environment” means the Customer-controlled network on which Customer deploys and operates","1. Definitions:
+“Account Information” means information about Customer provided by or for Customer or its Authorized Users to Kong
+in connection with the creation, administration or support of Customer’s account with Kong. For example, Account
+Information includes names, usernames, phone numbers, email addresses and billing information associated with
+Customer’s account with Kong.
+“Cloud Services” means the Kong-hosted software-as-a-service products and services that Kong makes generally available
+and that are purchased by Customer for use under an Order Form or used by Customer under a trial or preview.
+“Customer Content” means data and information submitted by or for Customer to the Cloud Services or passed
+through or processed on or within the Cloud Services by or for Customer. Customer Content does not include Account
+Information or Usage Data.
+“Customer Network Environment” means the Customer-controlled network on which Customer deploys and operates",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,24c8d00a-9499-49f6-ab87-316968c969df,2,¿Qué cambio se produjo respecto a Definición de Customer Content entre la versión anterior y la versión nueva del documento?,"Se amplía la definición de 'Customer Content' para incluir datos 'passed through or processed on or within the Cloud Services by or for Customer', además de los 'submitted by or for Customer to the Cloud Services'.
+
+Impacto descrito: Se amplía el alcance de lo que se considera 'Customer Content' para incluir datos que son transmitidos o procesados dentro de los Cloud Services, no solo los enviados a ellos.","1. Definitions:
+“Account Information” means information about Customer provided by or for Customer or its Authorized Users to Kong
+in connection with the creation, administration or support of Customer’s account with Kong. For example, Account
+Information includes names, usernames, phone numbers, email addresses and billing information associated with
+Customer’s account with Kong.
+“Cloud Services” means the Kong-hosted software-as-a-service products and services that Kong makes generally
+available and that are purchased by Customer for use under an Order Form or used by Customer under a free trial or free
+subscription tier.
+“Customer Content” means data and information submitted by or for Customer to the Cloud Services. Customer
+Content does not include Account Information or Usage Data.
+“Customer Network Environment” means the Customer-controlled network on which Customer deploys and operates","1. Definitions:
+“Account Information” means information about Customer provided by or for Customer or its Authorized Users to Kong
+in connection with the creation, administration or support of Customer’s account with Kong. For example, Account
+Information includes names, usernames, phone numbers, email addresses and billing information associated with
+Customer’s account with Kong.
+“Cloud Services” means the Kong-hosted software-as-a-service products and services that Kong makes generally available
+and that are purchased by Customer for use under an Order Form or used by Customer under a trial or preview.
+“Customer Content” means data and information submitted by or for Customer to the Cloud Services or passed
+through or processed on or within the Cloud Services by or for Customer. Customer Content does not include Account
+Information or Usage Data.
+“Customer Network Environment” means the Customer-controlled network on which Customer deploys and operates",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,24c8d00a-9499-49f6-ab87-316968c969df,3,¿Qué cambio se produjo respecto a Responsabilidad de Kong por uso de credenciales entre la versión anterior y la versión nueva del documento?,"En el fragmento nuevo, la declaración de que Kong no tendrá responsabilidad por acciones tomadas usando las credenciales del Cliente está ahora sujeta a las obligaciones de seguridad de Kong bajo este Addendum y el Acuerdo.
+
+Impacto descrito: La exclusión de responsabilidad de Kong se califica y no es absoluta, ya que está sujeta a sus propias obligaciones de seguridad.","3. Cloud Services User ID and Password Protection. Customer will require that all Authorized Users keep user ID and
+password information for Cloud Services confidential and not share such information between Authorized Users
+and/or with any unauthorized person. Kong will have no liability for actions taken using Customer’s user IDs and
+passwords, including any unauthorized use or access caused by misuse or misappropriation of such user IDs and
+passwords. Customer will be responsible for restricting access by any Authorized User who is no longer authorized to
+access or use the Cloud Services.","3. Cloud Services User ID and Password Protection. Customer will require that all Authorized Users keep user ID and
+password information for Cloud Services confidential and not share such information between Authorized Users and/or
+with any unauthorized person. Subject to Kong’s security obligations under this Addendum and the Agreement, Kong
+will have no liability for actions taken using Customer’s user IDs and passwords, including any unauthorized use or
+access caused by misuse or misappropriation of such user IDs and passwords. Customer will be responsible for
+restricting access by any Authorized User who is no longer authorized to access or use the Cloud Services.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,24c8d00a-9499-49f6-ab87-316968c969df,4,¿Qué cambio se produjo respecto a Restricciones adicionales del servicio en la nube - Uso de agentes automatizados entre la versión anterior y la versión nueva del documento?,"En la restricción (ii), el fragmento anterior prohíbe introducir agentes o scripts para 'produce multiple accounts, generate automated searches, requests or queries, or to strip or mine data'. El fragmento nuevo elimina 'generate automated searches, requests or queries'.
+
+Impacto descrito: Se reduce el alcance de la prohibición específica sobre agentes automatizados.","4. Cloud Services Additional Restrictions. In addition to any other restrictions included in the Agreement, Customer and
+its Affiliates must not and must not allow any third party to (i) interfere with, disrupt, alter, or modify the Cloud
+Services or any part of the Cloud Services, or create an undue burden on the Cloud Services or violate the integrity or
+security of the networks or services connected to the Cloud Services; (ii) introduce software or automated agents or
+scripts into the Cloud Services so as to produce multiple accounts, generate automated searches, requests or queries,
+or to strip or mine data from the Cloud Services; (iii) use the Cloud Services for unlawful, obscene, offensive or
+fraudulent content or activity or (iv) store or transmit any malicious code through the Cloud Services.","4. Cloud Services Additional Restrictions. In addition to any other restrictions included in the Agreement, Customer and
+its Affiliates must not and must not allow any third party to (i) interfere with, disrupt, alter, or modify the Cloud Services
+or any part of the Cloud Services, or create an undue burden on the Cloud Services or violate the integrity or security
+of the networks or services connected to the Cloud Services; (ii) introduce software or automated agents or scripts into
+the Cloud Services so as to produce multiple accounts, or to strip or mine data from the Cloud Services; (iii) use or
+permit the Cloud Services to be used for unlawful, obscene, offensive or fraudulent content or activity or (iv) store or
+transmit any malicious code through the Cloud Services.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,24c8d00a-9499-49f6-ab87-316968c969df,5,¿Qué cambio se produjo respecto a Restricciones adicionales del servicio en la nube - Contenido o actividad ilícita entre la versión anterior y la versión nueva del documento?,"En la restricción (iii), el fragmento anterior dice 'use the Cloud Services for unlawful... content or activity'. El fragmento nuevo dice 'use or permit the Cloud Services to be used for unlawful... content or activity'.
+
+Impacto descrito: La obligación se amplía para incluir no solo el uso directo, sino también el permitir el uso por parte de otros.","4. Cloud Services Additional Restrictions. In addition to any other restrictions included in the Agreement, Customer and
+its Affiliates must not and must not allow any third party to (i) interfere with, disrupt, alter, or modify the Cloud
+Services or any part of the Cloud Services, or create an undue burden on the Cloud Services or violate the integrity or
+security of the networks or services connected to the Cloud Services; (ii) introduce software or automated agents or
+scripts into the Cloud Services so as to produce multiple accounts, generate automated searches, requests or queries,
+or to strip or mine data from the Cloud Services; (iii) use the Cloud Services for unlawful, obscene, offensive or
+fraudulent content or activity or (iv) store or transmit any malicious code through the Cloud Services.","4. Cloud Services Additional Restrictions. In addition to any other restrictions included in the Agreement, Customer and
+its Affiliates must not and must not allow any third party to (i) interfere with, disrupt, alter, or modify the Cloud Services
+or any part of the Cloud Services, or create an undue burden on the Cloud Services or violate the integrity or security
+of the networks or services connected to the Cloud Services; (ii) introduce software or automated agents or scripts into
+the Cloud Services so as to produce multiple accounts, or to strip or mine data from the Cloud Services; (iii) use or
+permit the Cloud Services to be used for unlawful, obscene, offensive or fraudulent content or activity or (iv) store or
+transmit any malicious code through the Cloud Services.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,24c8d00a-9499-49f6-ab87-316968c969df,6,"¿Qué cambio se produjo respecto a Obligación de proveer servicios de soporte para pruebas gratuitas, beta o versiones preliminares entre la versión anterior y la versión nueva del documento?","En la versión anterior, Kong no tiene obligación de proveer servicios de soporte para 'free trials or beta or preview offerings'. En la nueva versión, se cambia a 'trials or previews' y se establece que Kong 'may, but is under no obligation to, provide Support Services' para ellos.
+
+Impacto descrito: La redacción cambia de una declaración absoluta de no obligación a una declaración de que Kong puede, pero no está obligado a, proveer soporte, y se simplifica la lista de tipos de ofertas (eliminando 'free', 'beta' y 'offerings').","5. Support Services and Service Level Agreement. During a Subscription Term, Kong will provide Customer the Support
+Services based on the subscription and support service level purchased by Customer under the applicable Order Form
+or as set out in the Product-Specific Terms and will provide Customer the uptime commitments for the applicable
+Cloud Services purchased by Customer under the Service Level Agreement (SLA). The Support Policy and SLA are
+incorporated into this Agreement by reference. The Support Services includes Updates to the Product as they become
+generally available to other Kong customers for the applicable Product during the relevant Subscription Term. For
+clarity, Kong is under no obligation to provide Support Services for free trials or beta or preview offerings. Kong may
+make changes to the Support Policy or the SLA with 30 days’ notice to Customer (via the support portal or otherwise),","5. Support Services and Service Level Agreement. During a Subscription Term, Kong will provide Customer the Support
+Services based on the subscription and support service level purchased by Customer under the applicable Order Form
+or as set out in the Product-Specific Terms and will provide Customer the uptime commitments for the applicable Cloud
+Services purchased by Customer under the Service Level Agreement (SLA). The Support Policy and SLA are incorporated
+into this Agreement by reference. The Support Services includes Updates to the Product as they become generally
+available to other Kong customers for the applicable Product during the relevant Subscription Term. Kong may, but is
+under no obligation to, provide Support Services for trials or previews. Kong may make changes to the Support Policy
+or the SLA with 30 days’ notice to Customer (via the support portal or otherwise), provided the change is in connection",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,24c8d00a-9499-49f6-ab87-316968c969df,7,¿Cómo cambió la redacción sobre la implementación y mantenimiento de las medidas de seguridad de Kong?,"La versión anterior establecía que Kong debía mantener e implementar medidas técnicas y organizativas. La versión nueva invierte el orden de los verbos a implementar y mantener. Se trata de una modificación de redacción que, por sí sola, no demuestra un cambio sustancial en la obligación.","7. Kong’s Security Measures. Kong will maintain and implement technical and organizational measures and applicable
+policies and procedures to help protect any personal data, Customer Content and Customer Confidential Information
+collected by it in performance of this Agreement against accidental or unlawful destruction or accidental loss,
+alteration, unauthorized disclosure or access, and which provide a level of security appropriate to the risk
+represented by the processing and the nature of the data to be protected. Further, Kong will maintain a security
+program under which Kong documents, implements and maintains the physical, administrative, and technical
+safeguards necessary to comply with the law, including applicable data protection laws, that applies to Kong’s
+provision of the Products, Support Services and/or Professional Services to Customer under this Agreement. Kong’s
+Technical and Organizational Security Measures as of the Addendum Effective Date are available at","8. Kong’s Security Measures. Kong will implement and maintain technical and organizational measures and applicable
+policies and procedures designed to protect any personal data, Customer Content and Customer Confidential
+Information processed by Kong in performance of this Agreement against accidental or unlawful destruction, loss,
+alteration, unauthorized disclosure or access, and which provide a level of security appropriate to the risk represented
+by the processing and the nature of the data to be protected. Further, Kong will maintain a security program under
+which Kong documents, implements and maintains the appropriate physical, administrative, and technical safeguards
+designed to comply with applicable law, including applicable data protection laws, and that applies to Kong’s provision
+of the Products, Support Services and/or Professional Services to Customer under this Agreement. Kong’s Technical",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,24c8d00a-9499-49f6-ab87-316968c969df,8,¿Qué modificación se realizó en la finalidad declarada de las medidas de protección de datos de Kong?,"La versión anterior indicaba que las medidas y procedimientos debían ayudar a proteger la información. La versión nueva establece que están diseñados para protegerla. Cambia la formulación de la finalidad de las medidas, aunque el texto no permite concluir por sí solo que exista una garantía de protección absoluta.","7. Kong’s Security Measures. Kong will maintain and implement technical and organizational measures and applicable
+policies and procedures to help protect any personal data, Customer Content and Customer Confidential Information
+collected by it in performance of this Agreement against accidental or unlawful destruction or accidental loss,
+alteration, unauthorized disclosure or access, and which provide a level of security appropriate to the risk
+represented by the processing and the nature of the data to be protected. Further, Kong will maintain a security
+program under which Kong documents, implements and maintains the physical, administrative, and technical
+safeguards necessary to comply with the law, including applicable data protection laws, that applies to Kong’s
+provision of the Products, Support Services and/or Professional Services to Customer under this Agreement. Kong’s
+Technical and Organizational Security Measures as of the Addendum Effective Date are available at","8. Kong’s Security Measures. Kong will implement and maintain technical and organizational measures and applicable
+policies and procedures designed to protect any personal data, Customer Content and Customer Confidential
+Information processed by Kong in performance of this Agreement against accidental or unlawful destruction, loss,
+alteration, unauthorized disclosure or access, and which provide a level of security appropriate to the risk represented
+by the processing and the nature of the data to be protected. Further, Kong will maintain a security program under
+which Kong documents, implements and maintains the appropriate physical, administrative, and technical safeguards
+designed to comply with applicable law, including applicable data protection laws, and that applies to Kong’s provision
+of the Products, Support Services and/or Professional Services to Customer under this Agreement. Kong’s Technical",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,24c8d00a-9499-49f6-ab87-316968c969df,9,¿Cómo cambió la descripción de los datos protegidos por las medidas de seguridad de Kong?,"La versión anterior se refería a información recopilada por Kong durante la ejecución del acuerdo, mientras que la versión nueva utiliza la expresión información procesada por Kong. El cambio amplía la formulación textual del alcance del tratamiento, sin que ello permita determinar por sí solo todos sus efectos jurídicos.","7. Kong’s Security Measures. Kong will maintain and implement technical and organizational measures and applicable
+policies and procedures to help protect any personal data, Customer Content and Customer Confidential Information
+collected by it in performance of this Agreement against accidental or unlawful destruction or accidental loss,
+alteration, unauthorized disclosure or access, and which provide a level of security appropriate to the risk
+represented by the processing and the nature of the data to be protected. Further, Kong will maintain a security
+program under which Kong documents, implements and maintains the physical, administrative, and technical
+safeguards necessary to comply with the law, including applicable data protection laws, that applies to Kong’s
+provision of the Products, Support Services and/or Professional Services to Customer under this Agreement. Kong’s
+Technical and Organizational Security Measures as of the Addendum Effective Date are available at","8. Kong’s Security Measures. Kong will implement and maintain technical and organizational measures and applicable
+policies and procedures designed to protect any personal data, Customer Content and Customer Confidential
+Information processed by Kong in performance of this Agreement against accidental or unlawful destruction, loss,
+alteration, unauthorized disclosure or access, and which provide a level of security appropriate to the risk represented
+by the processing and the nature of the data to be protected. Further, Kong will maintain a security program under
+which Kong documents, implements and maintains the appropriate physical, administrative, and technical safeguards
+designed to comply with applicable law, including applicable data protection laws, and that applies to Kong’s provision
+of the Products, Support Services and/or Professional Services to Customer under this Agreement. Kong’s Technical",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,24c8d00a-9499-49f6-ab87-316968c969df,10,¿Qué cambió en la referencia a la pérdida de información dentro de las medidas de seguridad de Kong?,"La versión anterior mencionaba expresamente la pérdida accidental de información. La versión nueva utiliza el término pérdida sin el calificativo accidental. La redacción es más general, aunque su alcance jurídico requiere interpretación.","7. Kong’s Security Measures. Kong will maintain and implement technical and organizational measures and applicable
+policies and procedures to help protect any personal data, Customer Content and Customer Confidential Information
+collected by it in performance of this Agreement against accidental or unlawful destruction or accidental loss,
+alteration, unauthorized disclosure or access, and which provide a level of security appropriate to the risk
+represented by the processing and the nature of the data to be protected. Further, Kong will maintain a security
+program under which Kong documents, implements and maintains the physical, administrative, and technical
+safeguards necessary to comply with the law, including applicable data protection laws, that applies to Kong’s
+provision of the Products, Support Services and/or Professional Services to Customer under this Agreement. Kong’s
+Technical and Organizational Security Measures as of the Addendum Effective Date are available at","8. Kong’s Security Measures. Kong will implement and maintain technical and organizational measures and applicable
+policies and procedures designed to protect any personal data, Customer Content and Customer Confidential
+Information processed by Kong in performance of this Agreement against accidental or unlawful destruction, loss,
+alteration, unauthorized disclosure or access, and which provide a level of security appropriate to the risk represented
+by the processing and the nature of the data to be protected. Further, Kong will maintain a security program under
+which Kong documents, implements and maintains the appropriate physical, administrative, and technical safeguards
+designed to comply with applicable law, including applicable data protection laws, and that applies to Kong’s provision
+of the Products, Support Services and/or Professional Services to Customer under this Agreement. Kong’s Technical",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,6d62cc46-efed-40f2-ae22-8034c3eff0c7,1,¿Qué cambio se produjo respecto a Versión del documento entre la versión anterior y la versión nueva del documento?,"Cambio de 'Version 2.5' a 'Version 2.6'.
+
+Impacto descrito: Identifica una versión posterior del documento.","PowerPlan Acceptable Use
+Policy
+Version 2.5
+Copyright © 2023 PowerPlan, Inc. All rights reserved.
+The contents of this material are intended for customers and end users of the PowerPlan Software.
+Unauthorized use, disclosure, or reproduction is strictly prohibited.
+Last Revised July 2023
+Table of Contents
+Introduction to the PowerPlan Acceptable Use Policy............................................... 3
+Definitions..................................................................................................................... 3
+Your Responsibilities.................................................................................................... 4
+Prohibited Data and Activities...................................................................................... 5
+ii
+Copyright © 2023 PowerPlan, Inc.
+Introduction to the PowerPlan Acceptable Use Policy
+PowerPlan’s Acceptable Use Policy (the “Policy”) is designed to provide Clients and their Authorized Users","PowerPlan Acceptable Use
+Policy
+Version 2.6
+Copyright © 2024 PowerPlan, Inc. All rights reserved.
+The contents of this material are intended for customers and end users of the PowerPlan Software.
+Unauthorized use, disclosure, or reproduction is strictly prohibited.
+Last Revised January 2024
+Table of Contents
+Introduction to the PowerPlan Acceptable Use Policy............................................... 3
+Definitions..................................................................................................................... 3
+Your Responsibilities.................................................................................................... 4
+Prohibited Data and Activities...................................................................................... 5
+ii
+Copyright © 2024 PowerPlan, Inc.
+Introduction to the PowerPlan Acceptable Use Policy
+PowerPlan’s Acceptable Use Policy (the “Policy”) is designed to provide Clients and their Authorized Users",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,6d62cc46-efed-40f2-ae22-8034c3eff0c7,2,¿Qué cambio se produjo respecto a Año de copyright entre la versión anterior y la versión nueva del documento?,"Cambio de 'Copyright © 2023' a 'Copyright © 2024'.
+
+Impacto descrito: Actualización del año de derechos de autor.","PowerPlan Acceptable Use
+Policy
+Version 2.5
+Copyright © 2023 PowerPlan, Inc. All rights reserved.
+The contents of this material are intended for customers and end users of the PowerPlan Software.
+Unauthorized use, disclosure, or reproduction is strictly prohibited.
+Last Revised July 2023
+Table of Contents
+Introduction to the PowerPlan Acceptable Use Policy............................................... 3
+Definitions..................................................................................................................... 3
+Your Responsibilities.................................................................................................... 4
+Prohibited Data and Activities...................................................................................... 5
+ii
+Copyright © 2023 PowerPlan, Inc.
+Introduction to the PowerPlan Acceptable Use Policy
+PowerPlan’s Acceptable Use Policy (the “Policy”) is designed to provide Clients and their Authorized Users","PowerPlan Acceptable Use
+Policy
+Version 2.6
+Copyright © 2024 PowerPlan, Inc. All rights reserved.
+The contents of this material are intended for customers and end users of the PowerPlan Software.
+Unauthorized use, disclosure, or reproduction is strictly prohibited.
+Last Revised January 2024
+Table of Contents
+Introduction to the PowerPlan Acceptable Use Policy............................................... 3
+Definitions..................................................................................................................... 3
+Your Responsibilities.................................................................................................... 4
+Prohibited Data and Activities...................................................................................... 5
+ii
+Copyright © 2024 PowerPlan, Inc.
+Introduction to the PowerPlan Acceptable Use Policy
+PowerPlan’s Acceptable Use Policy (the “Policy”) is designed to provide Clients and their Authorized Users",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,6d62cc46-efed-40f2-ae22-8034c3eff0c7,3,¿Qué cambio se produjo respecto a Fecha de última revisión entre la versión anterior y la versión nueva del documento?,"Cambio de 'Last Revised July 2023' a 'Last Revised January 2024'.
+
+Impacto descrito: Actualización de la fecha de la última modificación del documento.","PowerPlan Acceptable Use
+Policy
+Version 2.5
+Copyright © 2023 PowerPlan, Inc. All rights reserved.
+The contents of this material are intended for customers and end users of the PowerPlan Software.
+Unauthorized use, disclosure, or reproduction is strictly prohibited.
+Last Revised July 2023
+Table of Contents
+Introduction to the PowerPlan Acceptable Use Policy............................................... 3
+Definitions..................................................................................................................... 3
+Your Responsibilities.................................................................................................... 4
+Prohibited Data and Activities...................................................................................... 5
+ii
+Copyright © 2023 PowerPlan, Inc.
+Introduction to the PowerPlan Acceptable Use Policy
+PowerPlan’s Acceptable Use Policy (the “Policy”) is designed to provide Clients and their Authorized Users","PowerPlan Acceptable Use
+Policy
+Version 2.6
+Copyright © 2024 PowerPlan, Inc. All rights reserved.
+The contents of this material are intended for customers and end users of the PowerPlan Software.
+Unauthorized use, disclosure, or reproduction is strictly prohibited.
+Last Revised January 2024
+Table of Contents
+Introduction to the PowerPlan Acceptable Use Policy............................................... 3
+Definitions..................................................................................................................... 3
+Your Responsibilities.................................................................................................... 4
+Prohibited Data and Activities...................................................................................... 5
+ii
+Copyright © 2024 PowerPlan, Inc.
+Introduction to the PowerPlan Acceptable Use Policy
+PowerPlan’s Acceptable Use Policy (the “Policy”) is designed to provide Clients and their Authorized Users",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,6d62cc46-efed-40f2-ae22-8034c3eff0c7,4,¿Qué cambio se produjo respecto a Lista de leyes de privacidad aplicables entre la versión anterior y la versión nueva del documento?,"Se eliminaron las referencias a 'Virginia Consumer Data Protection Act' y 'Utah Consumer Privacy Act' del inicio de la lista. Se agregaron múltiples nuevas leyes estatales: 'Delaware Personal Data Privacy Act', 'Indiana Consumer Data Protection Act', 'Iowa Consumer Data Protection Act', 'Montana Consumer Data Privacy Act', 'Oregon Consumer Privacy Act', 'Tennessee Information Protection Act', 'Texas Data Privacy and Security Act'. La lista final se reordenó y expandió significativamente.
+
+Impacto descrito: Ampliación del alcance de las regulaciones de privacidad consideradas relevantes para la política.","Virginia Consumer Data Protection Act, the Colorado Privacy Act, the Utah Consumer Privacy
+Act, the Connecticut Act Concerning Personal Data Privacy and Online Monitoring, the
+Personal Information Protection and Electronic Documents Act (PIPEDA), the General Data
+Protection Regulation (GDPR), or the Privacy Act of Australia
+• protected health information subject to the Health Insurance Portability and Accountability Act
+(HIPAA)
+• information about children under the age of 16 subject to the Children’s Online Privacy
+Protection Act (COPPA) or similar laws
+• payment card data subject to PCI-DSS
+• ITAR-regulated data subject to International Traffic in Arms Regulations (22 CFR 120)
+• nonpublic personal information subject to the Gramm-Leach-Bliley Act (GLBA)
+You should not enter any such information or data in any free text fields of the Software, and you are
+solely responsible if you input any such information or data in or through the Software or Platform.","Colorado Privacy Act, the Connecticut Act Concerning Personal Data Privacy and Online
+Monitoring, the Delaware Personal Data Privacy Act, the Indiana Consumer Data Protection
+Act, the Iowa Consumer Data Protection Act, the Montana Consumer Data Privacy Act, the
+Oregon Consumer Privacy Act, the Tennessee Information Protection Act, the Texas Data
+Privacy and Security Act, the Utah Consumer Privacy Act, the Virginia Consumer Data
+Protection Act, the Personal Information Protection and Electronic Documents Act (PIPEDA),
+the General Data Protection Regulation (GDPR), or the Privacy Act of Australia
+• protected health information subject to the Health Insurance Portability and Accountability Act
+(HIPAA)
+• information about children under the age of 16 subject to the Children’s Online Privacy
+Protection Act (COPPA) or similar laws
+• payment card data subject to PCI-DSS
+• ITAR-regulated data subject to International Traffic in Arms Regulations (22 CFR 120)",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,6d62cc46-efed-40f2-ae22-8034c3eff0c7,5,¿Qué restricciones establece PowerPlan sobre la eliminación o modificación de avisos de propiedad intelectual?,"La política de PowerPlan prohíbe eliminar, borrar, alterar u ocultar marcas comerciales, documentación, garantías, exenciones de responsabilidad y avisos sobre derechos de autor u otros derechos de propiedad intelectual incluidos en el software o la documentación. La disposición se encuentra en ambas versiones.","harming in any manner the Software or Platform, or PowerPlan's provision of services to any third
+party, in whole or in part, including the cloud infrastructure that PowerPlan uses to deliver such
+services;
+5
+Copyright © 2023 PowerPlan, Inc.
+• removing, deleting, altering, or obscuring any trademarks, documentation, warranties or disclaimers,
+or any copyright, trademark, patent or other intellectual property or proprietary rights notices from the
+Software or Documentation;
+• accessing or using the Software, Documentation, Deliverables, Services, or Platform in any manner or
+for any purpose that infringes, misappropriates, or otherwise violates any Intellectual Property Rights
+or other right of any third party, or that violates any applicable Law; or
+• accessing or using the Software, Documentation, Deliverables, or Services for purposes of competitive
+analysis, the development, provision, or use of a substitutable software service or product, or any other","harming in any manner the Software or Platform, or PowerPlan's provision of services to any third
+party, in whole or in part, including the cloud infrastructure that PowerPlan uses to deliver such
+services;
+• removing, deleting, altering, or obscuring any trademarks, documentation, warranties or disclaimers,
+or any copyright, trademark, patent or other intellectual property or proprietary rights notices from the
+Software or Documentation;
+• accessing or using the Software, Documentation, Deliverables, Services, or Platform in any manner or
+for any purpose that infringes, misappropriates, or otherwise violates any Intellectual Property Rights
+or other right of any third party, or that violates any applicable Law; or
+• accessing or using the Software, Documentation, Deliverables, or Services for purposes of competitive
+analysis, the development, provision, or use of a substitutable software service or product, or any other",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,6d62cc46-efed-40f2-ae22-8034c3eff0c7,6,¿En qué plazo debe notificarse a PowerPlan una infracción real o potencial de su política?,"Cuando se descubre una infracción de la política, el cliente debe adoptar medidas razonables y legales para detenerla y mitigar sus efectos, y notificar a PowerPlan la actividad real o potencial dentro de las 24 horas. Esta obligación figura en ambas versiones.","purpose that is to PowerPlan's detriment or commercial disadvantage.
+In the event you discover a violation of this Policy, you will be responsible for, and directing your Affiliates and
+Authorized Users to, immediately: (a) take all reasonable and lawful measures within their respective control that
+are necessary to stop the activity or threatened activity and to mitigate its effects (including, where applicable,
+by discontinuing and preventing any unauthorized access to the Software or Platform and permanently erasing
+from their systems and destroying any data to which any of them have gained unauthorized access); and (b)
+notify PowerPlan of any such actual or threatened activity within twenty-four (24) hours.
+6
+Copyright © 2023 PowerPlan, Inc.","purpose that is to PowerPlan's detriment or commercial disadvantage.
+In the event you discover a violation of this Policy, you will be responsible for, and directing your Affiliates and
+Authorized Users to, immediately: (a) take all reasonable and lawful measures within their respective control that
+are necessary to stop the activity or threatened activity and to mitigate its effects (including, where applicable,
+by discontinuing and preventing any unauthorized access to the Software or Platform and permanently erasing
+from their systems and destroying any data to which any of them have gained unauthorized access); and (b)
+notify PowerPlan of any such actual or threatened activity within twenty-four (24) hours.
+6
+Copyright © 2024 PowerPlan, Inc.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,6d62cc46-efed-40f2-ae22-8034c3eff0c7,7,¿Cuál es el propósito de la política de uso aceptable de PowerPlan y a quiénes está dirigida?,"La política de uso aceptable de PowerPlan proporciona orientación a los clientes y usuarios autorizados sobre el uso adecuado de su software y plataforma. Se dirige a quienes utilizan sus servicios SaaS, servicios en la nube o servicios por suscripción.","Introduction to the PowerPlan Acceptable Use Policy PowerPlan’s Acceptable Use Policy (the “Policy”) is designed to provide Clients and their Authorized Users subscribed to either PowerPlan’s SaaS, Cloud Services, or Subscription Services guidance on the appropriate uses of PowerPlan’s Software and Platform.","Introduction to the PowerPlan Acceptable Use Policy PowerPlan’s Acceptable Use Policy (the “Policy”) is designed to provide Clients and their Authorized Users subscribed to either PowerPlan’s SaaS, Cloud Services, or Subscription Services guidance on the appropriate uses of PowerPlan’s Software and Platform.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,6d62cc46-efed-40f2-ae22-8034c3eff0c7,8,¿Cómo contribuye el cumplimiento de la política de uso aceptable a la seguridad de los servicios de PowerPlan?,"El cumplimiento de las directrices de la política de uso aceptable actúa conjuntamente con las obligaciones de PowerPlan establecidas en su política de seguridad, con el propósito de proporcionar un entorno diseñado para ser seguro para sus clientes.","The consistent adherence to the guidelines provided in this Policy works in conjunction with PowerPlan’s obligations in PowerPlan’s Security Policy to enable PowerPlan to provide an environment designed to be safe and secure for all clients subscribed to PowerPlan’s SaaS, Cloud Services, or Subscription Services.","The consistent adherence to the guidelines provided in this Policy works in conjunction with PowerPlan’s obligations in PowerPlan’s Security Policy to enable PowerPlan to provide an environment designed to be safe and secure for all clients subscribed to PowerPlan’s SaaS, Cloud Services, or Subscription Services.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,6d62cc46-efed-40f2-ae22-8034c3eff0c7,9,¿A quiénes hacen referencia los términos 'you' y 'your' en la política de PowerPlan?,"Los términos 'you' y 'your' hacen referencia a los clientes de PowerPlan que acceden o utilizan el software mediante una suscripción activa a servicios SaaS, servicios en la nube o servicios por suscripción.","All references to “you” or “your” refer to PowerPlan clients who are accessing or using Software pursuant to an active subscription for SaaS, Cloud Services, or Subscription Services.","All references to “you” or “your” refer to PowerPlan clients who are accessing or using Software pursuant to an active subscription for SaaS, Cloud Services, or Subscription Services.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,6d62cc46-efed-40f2-ae22-8034c3eff0c7,10,¿Por qué motivos puede PowerPlan actualizar su política de uso aceptable?,PowerPlan puede actualizar periódicamente su política de uso aceptable para mantenerla alineada con los estándares vigentes de la industria y abordar los riesgos conocidos y emergentes.,"To align with current industry standards and to align known and emerging risks, PowerPlan may update this Policy from time to time.","To align with current industry standards and to align known and emerging risks, PowerPlan may update this Policy from time to time.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c110ae7e-1378-4fca-915c-957fda4b63aa,1,¿Qué cambio se produjo respecto a Nombre y alcance del servicio entre la versión anterior y la versión nueva del documento?,"El servicio 'AI ASSISTANT' se renombra y divide en 'AI ASSISTANT-DOCS' y 'AI ASSISTANT-DATA', denominados colectivamente 'AI ASSISTANT SERVICES'.
+
+Impacto descrito: Cambia la definición del objeto de los términos, ampliando el alcance a dos servicios distintos.","AI ASSISTANT TERMS OF USE
+IMPORTANT: AI ASSISTANT AND ITS ASSOCIATED SOFTWARE TOOLS, AI FEATURES AND SERVICES
+(COLLECTIVELY, “AI ASSISTANT”) IS MADE AVAILABLE FOR USE SUBJECT TO THE FOLLOWING TERMS AND
+CONDITIONS (THESE “TERMS”). AI ASSISTANT MAY ONLY BE USED WITH A VALID SUBSCRIPTION TO THE
+2RING CLOUD SERVICE (“2RING CLOUD”). AI ASSISTANT IS AN OPTIONAL FEATURE THAT THE SUBSCRIBER
+MAY, AT ANY TIME, OPT OUT BY SUBMITTING A REQUEST TO HTTPS://WWW.2RING.COM/SUPPORT WITH
+THE SUBJECT LINE “AI ASSISTANT OPT-OUT REQUEST”.
+BY USING AI ASSISTANT YOU ARE AGREEING ON BEHALF OF THE SUBSCRIBER TO BE LEGALLY BOUND BY
+THESE TERMS AND YOUR USE AND ANY USER’S USE OF AI ASSISTANT SHALL CONSTITUTE THE SUBSCRIBER’S
+USE OF AI ASSISTANT UNDER THESE TERMS.
+EXCEPT TO THE EXTENT OTHERWISE SPECIFIED HEREIN, THESE TERMS INCORPORATE THE TERMS AND
+CONDITIONS OF THE 2RING CLOUD AGREEMENT PURSUANT TO WHICH YOU ARE USING 2RING CLOUD (THE","AI ASSISTANT TERMS OF USE
+Updated: February 18, 2026
+IMPORTANT: AI ASSISTANT-DOCS (FORMERLY, AI ASSISTANT) AND AI ASSISTANT-DATA,
+AND THEIR RESPECTIVE ASSOCIATED SOFTWARE TOOLS, AI FEATURES AND SERVICES
+(COLLECTIVELY, “AI ASSISTANT SERVICES”) ARE MADE AVAILABLE FOR USE SUBJECT
+TO THE FOLLOWING TERMS AND CONDITIONS (THESE “TERMS”). AI ASSISTANT
+SERVICES MAY ONLY BE USED WITH A VALID SUBSCRIPTION TO THE 2RING CLOUD
+SERVICE (“2RING CLOUD”). AI ASSISTANT SERVICES ARE OPTIONAL FEATURES.
+AI ASSISTANT-DOCS, WHICH IS MORE FULLY DESCRIBED IN SECTION 1(A) BELOW, IS
+TURNED ON AND AVAILABLE FOR ALL USERS UNLESS SUBSCRIBER SUBMITS A
+REQUEST TO 2RING TO OPT OUT OF AI ASSISTANT-DOCS BY EMAILING
+support@2ring.com WITH THE SUBJECT LINE “AI ASSISTANT-DOCS OPT-OUT
+REQUEST”.
+AI ASSISTANT-DATA, WHICH IS MORE FULLY DESCRIBED IN SECTION 1(B) BELOW, IS
+AVAILABLE TO USERS ONLY UPON SUBSCRIBER TURNING ON THIS SERVICE FROM
+SUBSCRIBER’S ADMIN INTERACE. AI ASSISTANTDATA MAY BE TURNED OFF AT ANY",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c110ae7e-1378-4fca-915c-957fda4b63aa,2,¿Qué cambio se produjo respecto a Condiciones de activación y desactivación entre la versión anterior y la versión nueva del documento?,"Se especifican condiciones distintas para cada servicio: AI ASSISTANT-DOCS está activo por defecto y se desactiva mediante solicitud; AI ASSISTANT-DATA está inactivo por defecto y se activa/desactiva desde la interfaz de administración.
+
+Impacto descrito: Se establecen procedimientos diferentes de consentimiento y control para cada servicio, a diferencia de la opción única de desactivación anterior.","AI ASSISTANT TERMS OF USE
+IMPORTANT: AI ASSISTANT AND ITS ASSOCIATED SOFTWARE TOOLS, AI FEATURES AND SERVICES
+(COLLECTIVELY, “AI ASSISTANT”) IS MADE AVAILABLE FOR USE SUBJECT TO THE FOLLOWING TERMS AND
+CONDITIONS (THESE “TERMS”). AI ASSISTANT MAY ONLY BE USED WITH A VALID SUBSCRIPTION TO THE
+2RING CLOUD SERVICE (“2RING CLOUD”). AI ASSISTANT IS AN OPTIONAL FEATURE THAT THE SUBSCRIBER
+MAY, AT ANY TIME, OPT OUT BY SUBMITTING A REQUEST TO HTTPS://WWW.2RING.COM/SUPPORT WITH
+THE SUBJECT LINE “AI ASSISTANT OPT-OUT REQUEST”.
+BY USING AI ASSISTANT YOU ARE AGREEING ON BEHALF OF THE SUBSCRIBER TO BE LEGALLY BOUND BY
+THESE TERMS AND YOUR USE AND ANY USER’S USE OF AI ASSISTANT SHALL CONSTITUTE THE SUBSCRIBER’S
+USE OF AI ASSISTANT UNDER THESE TERMS.
+EXCEPT TO THE EXTENT OTHERWISE SPECIFIED HEREIN, THESE TERMS INCORPORATE THE TERMS AND
+CONDITIONS OF THE 2RING CLOUD AGREEMENT PURSUANT TO WHICH YOU ARE USING 2RING CLOUD (THE","AI ASSISTANT TERMS OF USE
+Updated: February 18, 2026
+IMPORTANT: AI ASSISTANT-DOCS (FORMERLY, AI ASSISTANT) AND AI ASSISTANT-DATA,
+AND THEIR RESPECTIVE ASSOCIATED SOFTWARE TOOLS, AI FEATURES AND SERVICES
+(COLLECTIVELY, “AI ASSISTANT SERVICES”) ARE MADE AVAILABLE FOR USE SUBJECT
+TO THE FOLLOWING TERMS AND CONDITIONS (THESE “TERMS”). AI ASSISTANT
+SERVICES MAY ONLY BE USED WITH A VALID SUBSCRIPTION TO THE 2RING CLOUD
+SERVICE (“2RING CLOUD”). AI ASSISTANT SERVICES ARE OPTIONAL FEATURES.
+AI ASSISTANT-DOCS, WHICH IS MORE FULLY DESCRIBED IN SECTION 1(A) BELOW, IS
+TURNED ON AND AVAILABLE FOR ALL USERS UNLESS SUBSCRIBER SUBMITS A
+REQUEST TO 2RING TO OPT OUT OF AI ASSISTANT-DOCS BY EMAILING
+support@2ring.com WITH THE SUBJECT LINE “AI ASSISTANT-DOCS OPT-OUT
+REQUEST”.
+AI ASSISTANT-DATA, WHICH IS MORE FULLY DESCRIBED IN SECTION 1(B) BELOW, IS
+AVAILABLE TO USERS ONLY UPON SUBSCRIBER TURNING ON THIS SERVICE FROM
+SUBSCRIBER’S ADMIN INTERACE. AI ASSISTANTDATA MAY BE TURNED OFF AT ANY",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c110ae7e-1378-4fca-915c-957fda4b63aa,3,¿Qué cambio se produjo respecto a Mecanismo de desactivación (opt-out) entre la versión anterior y la versión nueva del documento?,"El procedimiento para desactivar 'AI ASSISTANT-DOCS' cambia de enviar una solicitud a una URL específica a enviar un correo electrónico a 'support@2ring.com'.
+
+Impacto descrito: Modifica el canal y el método para ejercer la opción de desactivar el servicio.","AI ASSISTANT TERMS OF USE
+IMPORTANT: AI ASSISTANT AND ITS ASSOCIATED SOFTWARE TOOLS, AI FEATURES AND SERVICES
+(COLLECTIVELY, “AI ASSISTANT”) IS MADE AVAILABLE FOR USE SUBJECT TO THE FOLLOWING TERMS AND
+CONDITIONS (THESE “TERMS”). AI ASSISTANT MAY ONLY BE USED WITH A VALID SUBSCRIPTION TO THE
+2RING CLOUD SERVICE (“2RING CLOUD”). AI ASSISTANT IS AN OPTIONAL FEATURE THAT THE SUBSCRIBER
+MAY, AT ANY TIME, OPT OUT BY SUBMITTING A REQUEST TO HTTPS://WWW.2RING.COM/SUPPORT WITH
+THE SUBJECT LINE “AI ASSISTANT OPT-OUT REQUEST”.
+BY USING AI ASSISTANT YOU ARE AGREEING ON BEHALF OF THE SUBSCRIBER TO BE LEGALLY BOUND BY
+THESE TERMS AND YOUR USE AND ANY USER’S USE OF AI ASSISTANT SHALL CONSTITUTE THE SUBSCRIBER’S
+USE OF AI ASSISTANT UNDER THESE TERMS.
+EXCEPT TO THE EXTENT OTHERWISE SPECIFIED HEREIN, THESE TERMS INCORPORATE THE TERMS AND
+CONDITIONS OF THE 2RING CLOUD AGREEMENT PURSUANT TO WHICH YOU ARE USING 2RING CLOUD (THE","AI ASSISTANT TERMS OF USE
+Updated: February 18, 2026
+IMPORTANT: AI ASSISTANT-DOCS (FORMERLY, AI ASSISTANT) AND AI ASSISTANT-DATA,
+AND THEIR RESPECTIVE ASSOCIATED SOFTWARE TOOLS, AI FEATURES AND SERVICES
+(COLLECTIVELY, “AI ASSISTANT SERVICES”) ARE MADE AVAILABLE FOR USE SUBJECT
+TO THE FOLLOWING TERMS AND CONDITIONS (THESE “TERMS”). AI ASSISTANT
+SERVICES MAY ONLY BE USED WITH A VALID SUBSCRIPTION TO THE 2RING CLOUD
+SERVICE (“2RING CLOUD”). AI ASSISTANT SERVICES ARE OPTIONAL FEATURES.
+AI ASSISTANT-DOCS, WHICH IS MORE FULLY DESCRIBED IN SECTION 1(A) BELOW, IS
+TURNED ON AND AVAILABLE FOR ALL USERS UNLESS SUBSCRIBER SUBMITS A
+REQUEST TO 2RING TO OPT OUT OF AI ASSISTANT-DOCS BY EMAILING
+support@2ring.com WITH THE SUBJECT LINE “AI ASSISTANT-DOCS OPT-OUT
+REQUEST”.
+AI ASSISTANT-DATA, WHICH IS MORE FULLY DESCRIBED IN SECTION 1(B) BELOW, IS
+AVAILABLE TO USERS ONLY UPON SUBSCRIBER TURNING ON THIS SERVICE FROM
+SUBSCRIBER’S ADMIN INTERACE. AI ASSISTANTDATA MAY BE TURNED OFF AT ANY",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c110ae7e-1378-4fca-915c-957fda4b63aa,4,¿Qué cambio se produjo respecto a Ámbito de aceptación de los términos entre la versión anterior y la versión nueva del documento?,"La aceptación de los términos se extiende de 'AI ASSISTANT' a 'AI ASSISTANT SERVICES'.
+
+Impacto descrito: La obligación de cumplir los términos ahora abarca todos los servicios de AI Assistant, no solo uno.","“2RING CLOUD AGREEMENT”). CAPITALIZED TERMS USED IN THESE TERMS BUT NOT DEFINED HEREIN SHALL
+HAVE THE MEANING GIVEN TO SUCH TERM IN THE 2RING CLOUD AGREEMENT. THESE TERMS CONSTITUTE
+AN “ADDITIONAL POLICY” AS SUCH TERM IS USED IN THE 2RING CLOUD AGREEMENT.","TIME BY SUBSCRIBER FROM THE ADMIN INTERFACE.
+BY USING AI ASSISTANT SERVICES YOU ARE AGREEING ON BEHALF OF THE
+SUBSCRIBER TO BE LEGALLY BOUND BY THESE TERMS AND YOUR USE AND ANY
+USER’S USE OF ANY AI ASSISTANT SERVICES SHALL CONSTITUTE THE SUBSCRIBER’S
+USE OF SUCH AI ASSISTANT SERVICES UNDER THESE TERMS.
+EXCEPT TO THE EXTENT OTHERWISE SPECIFIED HEREIN, THESE TERMS INCORPORATE
+THE TERMS AND CONDITIONS OF THE 2RING CLOUD AGREEMENT PURSUANT TO
+WHICH YOU ARE USING 2RING CLOUD (THE “2RING CLOUD
+AGREEMENT”). CAPITALIZED TERMS USED IN THESE TERMS BUT NOT DEFINED
+HEREIN SHALL HAVE THE MEANING GIVEN TO SUCH TERM IN THE 2RING CLOUD
+AGREEMENT. THESE TERMS CONSTITUTE AN “ADDITIONAL POLICY” AS SUCH TERM IS
+USED IN THE 2RING CLOUD AGREEMENT.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c110ae7e-1378-4fca-915c-957fda4b63aa,5,¿Qué cambio se produjo respecto a Alcance del servicio entre la versión anterior y la versión nueva del documento?,"El alcance de 'AI Assistant' (ahora 'AI Assistant-Docs') se redefine de buscar en '2Ring’s databases' a buscar en '2Ring documents and websites'.
+
+Impacto descrito: Cambia la definición de la fuente de información consultable por el servicio.","1. Scope. AI Assistant is a search tool and service for querying certain documentation, materials, and
+content comprised in 2Ring’s databases (collectively, “2Ring Content”). When Subscriber uses AI
+Assistant, Subscriber may be asked to input or upload content (collectively, “Input”). The Input will be
+used by AI Assistant to generate an output, such as text (including specifications, code, configurations,
+and other parameters), documents, images, audio files, video files, and other content (collectively,
+“Output”). Subscriber may use the Input with, and use the Output generated by, AI Assistant, only in
+accordance with these Terms. 2Ring reserves the right to throttle, limit, disable, suspend, or terminate
+Subscriber’s right to use or access AI Assistant, 2Ring Content or the Output at any time in 2Ring’s sole
+discretion with or without prior notice.","1. Scope
+a. AI Assistant-Docs: AI Assistant-Docs is a search tool and service for querying certain
+information, materials, and content comprised in 2Ring documents and websites
+(collectively, “2Ring Content”). When Subscriber uses AI Assistant-Docs, Subscriber may
+be asked to input or upload content through the prompt box (collectively, “Input”). The
+Input will be used by AI Assistant-Docs to generate an output, such as text (including
+specifications, code, configurations, and other parameters), documents, images, audio
+files, video files, and other content (collectively, “Output”). Subscriber may use the Input
+with, and use the Output generated by, AI Assistant-Docs, only in accordance with these
+Terms. 2Ring reserves the right to throttle, limit, disable, suspend, or terminate
+Subscriber’s right to use or access AI Assistant-Docs, 2Ring Content or the Output at any
+time in 2Ring’s sole discretion with or without prior notice. SUBSCRIBER AGREES NOT TO",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c110ae7e-1378-4fca-915c-957fda4b63aa,6,¿Qué cambio se produjo respecto a Mecanismo de entrada (Input) entre la versión anterior y la versión nueva del documento?,"Se especifica que el 'Input' para 'AI Assistant-Docs' se realiza 'through the prompt box'.
+
+Impacto descrito: Se añade una especificación sobre la interfaz de entrada de datos que no estaba presente en la versión anterior.","1. Scope. AI Assistant is a search tool and service for querying certain documentation, materials, and
+content comprised in 2Ring’s databases (collectively, “2Ring Content”). When Subscriber uses AI
+Assistant, Subscriber may be asked to input or upload content (collectively, “Input”). The Input will be
+used by AI Assistant to generate an output, such as text (including specifications, code, configurations,
+and other parameters), documents, images, audio files, video files, and other content (collectively,
+“Output”). Subscriber may use the Input with, and use the Output generated by, AI Assistant, only in
+accordance with these Terms. 2Ring reserves the right to throttle, limit, disable, suspend, or terminate
+Subscriber’s right to use or access AI Assistant, 2Ring Content or the Output at any time in 2Ring’s sole
+discretion with or without prior notice.","1. Scope
+a. AI Assistant-Docs: AI Assistant-Docs is a search tool and service for querying certain
+information, materials, and content comprised in 2Ring documents and websites
+(collectively, “2Ring Content”). When Subscriber uses AI Assistant-Docs, Subscriber may
+be asked to input or upload content through the prompt box (collectively, “Input”). The
+Input will be used by AI Assistant-Docs to generate an output, such as text (including
+specifications, code, configurations, and other parameters), documents, images, audio
+files, video files, and other content (collectively, “Output”). Subscriber may use the Input
+with, and use the Output generated by, AI Assistant-Docs, only in accordance with these
+Terms. 2Ring reserves the right to throttle, limit, disable, suspend, or terminate
+Subscriber’s right to use or access AI Assistant-Docs, 2Ring Content or the Output at any
+time in 2Ring’s sole discretion with or without prior notice. SUBSCRIBER AGREES NOT TO",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c110ae7e-1378-4fca-915c-957fda4b63aa,7,¿Qué modificación presenta 2Ring en los servicios de AI Assistant que utilizan la API de Gemini?,La versión anterior indicaba que 2Ring utilizaba la API de Gemini de Google en relación con AI Assistant para producir resultados. La versión nueva identifica expresamente AI Assistant-Docs y AI Assistant-Data. Se especifican las modalidades del servicio mencionadas en esa disposición.,"2. Input
+a. As between Subscriber and 2Ring, except for any 2Ring Content included in any Input,
+Subscriber shall be responsible for all other content in the Input (such content collectively,
+“Subscriber Input”). Except to the extent otherwise specified herein, the terms and conditions
+applicable to Subscriber Content in the 2Ring Cloud Agreement shall also apply to Subscriber
+Input. Subscriber acknowledges that nothing hereunder or in the 2Ring Cloud Agreement shall
+restrict 2Ring’s use of input or content provided by other subscribers that is the same as or
+similar to Subscriber Input.
+b. 2Ring uses Google, Inc.’s (“Google”) Gemini API services in connection with AI Assistant to
+produce the Output. Without limiting any licenses granted to 2Ring in these Terms or the
+2Ring Cloud Agreement, Subscriber acknowledges and agrees that 2Ring may provide
+Subscriber Input to Google in order to deliver the Output and AI Assistant services hereunder.","2. Input
+a. As between Subscriber and 2Ring, except for any 2Ring Content included in any Input,
+Subscriber shall be responsible for all other content in the Input (such content collectively,
+“Subscriber Input”). Except to the extent otherwise specified herein, the terms and
+conditions applicable to Subscriber Content in the 2Ring Cloud Agreement shall also apply
+to Subscriber Input. Subscriber acknowledges that nothing hereunder or in the 2Ring
+Cloud Agreement shall restrict 2Ring’s use of input or content provided by other
+subscribers that is the same as or similar to Subscriber Input.
+b. 2Ring uses Google, Inc.’s (“Google”) Gemini API services in connection with AI Assistant-
+Docs and AI Assistant-Data to produce the Output. Without limiting any licenses granted
+to 2Ring in these Terms or the 2Ring Cloud Agreement, Subscriber acknowledges and
+agrees that 2Ring may provide Subscriber Input to Google in order to deliver the Output and",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c110ae7e-1378-4fca-915c-957fda4b63aa,8,¿Cómo cambió la denominación del servicio de inteligencia artificial en la cláusula sobre generación y revisión de resultados de 2Ring?,"La versión anterior utiliza la denominación AI Assistant al describir los algoritmos, modelos de lenguaje y aprendizaje automático empleados para producir resultados. La versión nueva emplea AI Assistant Services. En ambas se mantiene la responsabilidad del suscriptor de evaluar la exactitud, integridad, pertinencia y legalidad de los resultados para su uso.","3. Output. AI Assistant uses artificial intelligence algorithms, language models and machine learning, to
+search, select, summarize and deliver content included in the Output. AI Assistant has not been
+designed for any specific use case, or to eliminate any bias, inaccuracies or incompleteness of any
+information or data on which it has been trained on. Subscriber is solely responsible for all use of the
+Output and evaluating the Output for accuracy, completeness, appropriateness, and lawfulness for
+Subscriber’s use case, including by utilizing human and professional review to review the source
+information as appropriate.","3. Output. AI Assistant Services use artificial intelligence algorithms, language models
+and machine learning, to search, select, summarize and deliver content included in the
+Output. AI Assistant Services have not been designed for any specific use case, or to
+eliminate any bias, inaccuracies or incompleteness of any information or data on which it
+has been trained on. Subscriber is solely responsible for all use of the Output and
+evaluating the Output for accuracy, completeness, appropriateness, and lawfulness for
+Questions? Concerns? Please email us at legal@2Ring.com | 2Ring Cloud Terms: 2Ring.com/LegalCloud
+AI ASSISTANT TERMS OF USE
+Updated: February 18, 2026
+Subscriber’s use case, including by utilizing human and professional review to review the
+source information as appropriate.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c110ae7e-1378-4fca-915c-957fda4b63aa,9,¿Qué cambio se produjo respecto a Definición de productos/servicios cubiertos entre la versión anterior y la versión nueva del documento?,"En la definición de derechos de propiedad intelectual y uso permitido, 'AI Assistant' se reemplaza por 'AI Assistant-Docs' y 'AI Assistant-Data'.
+
+Impacto descrito: El alcance de los derechos de propiedad y el uso permitido ahora se especifica para componentes separados (Docs y Data) en lugar de un producto general 'AI Assistant'.","4. 2Ring Proprietary Rights. As between Subscriber and 2Ring, 2Ring exclusively owns all intellectual
+property rights in and to AI Assistant, 2Ring Content, and the Output (excluding any Subscriber Input
+included therein). Subject to these Terms, Subscriber and its Users may use AI Assistant, 2Ring
+Content and all or any portion of the Output, solely for Subscriber’s and its Affiliates’ internal
+purposes in connection with their use of 2Ring Cloud. No other use or license is implied or granted
+by 2Ring in these Terms.","4. 2Ring Proprietary Rights. As between Subscriber and 2Ring, 2Ring exclusively owns all
+intellectual property rights in and to AI Assistant-Docs, AI Assistant-Data, 2Ring Content,
+and the Output (excluding any Subscriber Input included therein). Subject to these Terms,
+Subscriber and its Users may use AI Assistant-Docs, AI Assistant-Data, 2Ring Content and
+all or any portion of the Output, solely for Subscriber’s and its A(cid:431)iliates’ internal purposes
+in connection with their use of 2Ring Cloud. No other use or license is implied or granted
+by 2Ring in these Terms.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,c110ae7e-1378-4fca-915c-957fda4b63aa,10,¿Qué cambio se produjo respecto a Uso permitido entre la versión anterior y la versión nueva del documento?,"El derecho de uso para el Suscriptor y sus Usuarios ahora se aplica a 'AI Assistant-Docs, AI Assistant-Data' en lugar de solo a 'AI Assistant'.
+
+Impacto descrito: El permiso de uso se extiende explícitamente a los nuevos componentes definidos.","4. 2Ring Proprietary Rights. As between Subscriber and 2Ring, 2Ring exclusively owns all intellectual
+property rights in and to AI Assistant, 2Ring Content, and the Output (excluding any Subscriber Input
+included therein). Subject to these Terms, Subscriber and its Users may use AI Assistant, 2Ring
+Content and all or any portion of the Output, solely for Subscriber’s and its Affiliates’ internal
+purposes in connection with their use of 2Ring Cloud. No other use or license is implied or granted
+by 2Ring in these Terms.","4. 2Ring Proprietary Rights. As between Subscriber and 2Ring, 2Ring exclusively owns all
+intellectual property rights in and to AI Assistant-Docs, AI Assistant-Data, 2Ring Content,
+and the Output (excluding any Subscriber Input included therein). Subject to these Terms,
+Subscriber and its Users may use AI Assistant-Docs, AI Assistant-Data, 2Ring Content and
+all or any portion of the Output, solely for Subscriber’s and its A(cid:431)iliates’ internal purposes
+in connection with their use of 2Ring Cloud. No other use or license is implied or granted
+by 2Ring in these Terms.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,a8e3debb-bf84-4bba-82ed-04135f038b65,1,¿Qué cambio se produjo respecto a Información requerida para distribución en App Store entre la versión anterior y la versión nueva del documento?,"En el fragmento nuevo, la lista de información que el Cliente debe proporcionar a Staffbase se amplía. La versión anterior especificaba 'Customer’s Employee App privacy policy and any other information about personal data processing required by the relevant App Store'. La versión nueva añade 'and any other information required by the relevant App Store' al final de la lista.
+
+Impacto descrito: El Cliente tiene una obligación potencialmente más amplia de proporcionar información a Staffbase, ya que no se limita solo a la información sobre el procesamiento de datos personales, sino a cualquier otra información que requiera la App Store.","App Store Distribution Support. Staffbase shall use reasonable efforts to support Customer in its App Store
+submissions, such as providing any needed documentation or information about the Employee App that is available to
+Staffbase. Unless otherwise agreed in writing, Customer is responsible for the distribution and use of their Employee
+App in the relevant App Store(s). When Staffbase, on Customer’s instructions and behalf, distributes the Employee App
+via Staffbase’s own App Store account, Customer remains responsible for the distribution and use of the Employee App
+as set out in the Agreement and Customer shall provide Staffbase with all required information necessary for Staffbase
+to distribute and maintain the Employee App in the App Store (including Customer’s Employee App privacy policy and
+any other information about personal data processing required by the relevant App Store).","App Store Distribution Support. Staffbase shall use reasonable efforts to support Customer in its App Store
+submissions, such as providing any needed documentation or information about the Employee App that is available to
+Staffbase. Unless otherwise agreed in writing, Customer is responsible for the distribution and use of their Employee
+App in the relevant App Store(s). When Staffbase, on Customerʼs instructions and behalf, distributes the Employee App,
+Customer remains responsible for the distribution and use of the Employee App as set out in the Agreement and
+Customer shall provide Staffbase with all required information necessary for Staffbase to distribute and maintain the
+Employee App in the App Store (including Customerʼs Employee App privacy policy, other information about personal
+data processing required by the relevant App Store, and any other information required by the relevant App Store).",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,a8e3debb-bf84-4bba-82ed-04135f038b65,2,¿Qué cambio se produjo respecto a Limitaciones de espacio de almacenamiento entre la versión anterior y la versión nueva del documento?,"Se eliminó la frase 'as specified in the Dirico Documentation' que especificaba dónde se detallaban las limitaciones.
+
+Impacto descrito: La fuente de referencia para las limitaciones de espacio de almacenamiento ya no está especificada en el fragmento.","Storage space. Storage space for Comms Control is subject to limitations, as specified in the Dirico Documentation.
+Customer may be able to purchase additional storage space. Staffbase shall make available additional storage space as
+specified in the Order.","Storage space. Storage space for Comms Control is subject to limitations. Customer may be able to purchase
+additional storage space. Staffbase shall make available additional storage space as specified in the Order.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,a8e3debb-bf84-4bba-82ed-04135f038b65,3,¿Qué cambio se produjo respecto a Definición de Dirico Documentation entre la versión anterior y la versión nueva del documento?,"El fragmento anterior contenía la cláusula 'Updated Definitions. When Customer uses Comm Control, the following definition applies: “Dirico Documentation” includes the documentation available at https://helpcenter.dirico.io/en/articles/6911870-function-description.'. El fragmento nuevo está vacío.
+
+Impacto descrito: Se elimina la definición aplicable cuando el Cliente usa Comm Control, incluyendo la referencia a la URL de la documentación.","Updated Definitions. When Customer uses Comm Control, the following definition applies:
+“Dirico Documentation” includes the documentation available at
+https://helpcenter.dirico.io/en/articles/6911870-function-description.",,LOCALIZADA,SIN_EVIDENCIA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,a8e3debb-bf84-4bba-82ed-04135f038b65,4,¿Qué cambio se produjo respecto a Propiedad de los Prompts entre la versión anterior y la versión nueva del documento?,"En la versión nueva se añade que el Cliente 'retains ownership rights in Prompts' (conserva los derechos de propiedad sobre los Prompts). La versión anterior no mencionaba la propiedad de los Prompts.
+
+Impacto descrito: Se establece explícitamente que el Cliente conserva los derechos de propiedad sobre los Prompts, un aspecto no definido previamente.","General. Certain features and functionality of the Services powered by artificial intelligence (including machine
+learning) (“AI Features”) allow Customer to provide prompts, scripts, queries or other input (“Prompts”) in order to
+generate answers, text, images, or other content based on such Prompts (“AI Output”). As between the parties, and to
+the extent permitted by applicable law, Customer owns all AI Output. Customer shall ensure that its use of AI Features
+(including the use of any Prompts and AI Output) happens in a responsible manner and does not violate any applicable
+law or the Agreement.","General. Certain features and functionality of the Services powered by artificial intelligence (including machine
+learning) (“AI Featuresˮ) allow Customer to provide prompts, scripts, queries or other input (“Promptsˮ) in order to
+generate answers, text, images, or other content based on such Prompts (“AI Outputˮ). As between the parties, and to
+the extent permitted by applicable law, Customer retains ownership rights in Prompts and owns all AI Output. Customer
+Product-Specific Terms - v2025q5 Page 3 of 4
+shall ensure that its use of AI Features (including the use of any Prompts and AI Output) does not violate any applicable
+law or the Agreement.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,a8e3debb-bf84-4bba-82ed-04135f038b65,5,¿Qué cambio se produjo respecto a Responsabilidad del Cliente en el uso de las AI Features entre la versión anterior y la versión nueva del documento?,"En la versión anterior, el Cliente debía asegurar que su uso de las AI Features ocurriera 'in a responsible manner and does not violate any applicable law or the Agreement'. En la versión nueva, se elimina la frase 'in a responsible manner and', quedando solo 'does not violate any applicable law or the Agreement'.
+
+Impacto descrito: Se elimina la obligación específica de que el uso sea 'de manera responsable', dejando solo la prohibición de violar la ley o el Acuerdo.","General. Certain features and functionality of the Services powered by artificial intelligence (including machine
+learning) (“AI Features”) allow Customer to provide prompts, scripts, queries or other input (“Prompts”) in order to
+generate answers, text, images, or other content based on such Prompts (“AI Output”). As between the parties, and to
+the extent permitted by applicable law, Customer owns all AI Output. Customer shall ensure that its use of AI Features
+(including the use of any Prompts and AI Output) happens in a responsible manner and does not violate any applicable
+law or the Agreement.","General. Certain features and functionality of the Services powered by artificial intelligence (including machine
+learning) (“AI Featuresˮ) allow Customer to provide prompts, scripts, queries or other input (“Promptsˮ) in order to
+generate answers, text, images, or other content based on such Prompts (“AI Outputˮ). As between the parties, and to
+the extent permitted by applicable law, Customer retains ownership rights in Prompts and owns all AI Output. Customer
+Product-Specific Terms - v2025q5 Page 3 of 4
+shall ensure that its use of AI Features (including the use of any Prompts and AI Output) does not violate any applicable
+law or the Agreement.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,a8e3debb-bf84-4bba-82ed-04135f038b65,6,¿Qué cambio se produjo respecto a Limitaciones del AI Output entre la versión anterior y la versión nueva del documento?,"La cláusula completa que describe las limitaciones y riesgos del contenido generado por IA (AI Output) ha sido eliminada.
+
+Impacto descrito: Se elimina el reconocimiento explícito por parte del Cliente de que el AI Output puede contener errores, ser engañoso, repetitivo, fuera de contexto, sesgado, discriminatorio u ofensivo.","Limitations to Generated Content. Customer acknowledges that there are limitations with respect to artificial
+intelligence AI)-generated AI Output because it is automatically generated. AI Output may contain errors or be
+misleading, can be repetitive or formulaic, may be out of context or not make sense, and may be biased and generate
+content that is discriminatory or offensive.",,LOCALIZADA,SIN_EVIDENCIA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,a8e3debb-bf84-4bba-82ed-04135f038b65,7,¿Qué cambio se produjo respecto a Responsabilidad por Salidas de IA entre la versión anterior y la versión nueva del documento?,"En la versión nueva se agrega la frase 'and Staffbase will in no way be liable or responsible for Customerʼs use of AI Output or any omissions or errors in such AI Output' después de 'Staffbase'.
+
+Impacto descrito: Se establece explícitamente que Staffbase no será responsable de ningún modo por el uso, omisiones o errores en las Salidas de IA por parte del Cliente.","Disclaimer. AI Outputs are generated through machine learning processes and are not tested, verified, endorsed or
+guaranteed to be accurate, complete or current by Staffbase. Customer should independently review and verify all AI
+Outputs as to appropriateness for any or all Customer use cases or applications.
+Product-SpecificTerms-v2023q4 Page3of3","Disclaimer. AI Outputs are generated through machine learning processes and are not tested, verified, endorsed or
+guaranteed to be accurate, complete or current by Staffbase and Staffbase will in no way be liable or responsible for
+Customerʼs use of AI Output or any omissions or errors in such AI Output. Customer should independently review and
+verify all AI Outputs as to appropriateness for any or all Customer use cases or applications.",LOCALIZADA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,a8e3debb-bf84-4bba-82ed-04135f038b65,8,¿Qué cambio se produjo respecto a Obligaciones del Cliente con la App Store entre la versión anterior y la versión nueva del documento?,"Se agrega una cláusula completa que obliga al Cliente a cumplir con los términos de la App Store y las solicitudes de información de esta. Se establece que Staffbase puede contactar al titular de la cuenta y se reserva el derecho de suspender la distribución de la App si el Cliente no cumple.
+
+Impacto descrito: Se introducen nuevas obligaciones para el Cliente y una consecuencia (suspensión) por incumplimiento relacionado con la App Store.",,"Customer must comply with all terms and conditions of the relevant App Store. In addition, Customer must comply with
+all requests for information and instructions made by the relevant App Store. Staffbase may contact the primary account
+holder of Customerʼs developer account to inform Customer of certain App Store requests or instructions. If Customer
+fails to comply with specific App Store requests or instructions related to their Employee App, Staffbase reserves the
+right to suspend distribution of the Employee App.",SIN_EVIDENCIA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,a8e3debb-bf84-4bba-82ed-04135f038b65,9,¿Qué cambio se produjo respecto a Condiciones de uso de la API de YouTube entre la versión anterior y la versión nueva del documento?,"Se agrega la obligación del Cliente de acatar los Términos de Servicio de YouTube al usar la integración de YouTube dentro de la plataforma Communications Control.
+
+Impacto descrito: El Cliente queda sujeto a un conjunto adicional de términos externos (de un tercero) por el uso de una funcionalidad específica.",,"Youtube API. By using the Youtube integration within the Communications Control platform, Customer agrees to be
+bound by the YouTube Terms of Service, found at: https://www.youtube.com/t/terms.",SIN_EVIDENCIA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
+Sin nombre,a8e3debb-bf84-4bba-82ed-04135f038b65,10,¿Qué cambio se produjo respecto a Uso de Contenido del Cliente para IA de terceros entre la versión anterior y la versión nueva del documento?,"Se agrega una prohibición expresa: Staffbase no utilizará ningún Contenido del Cliente para entrenar, desarrollar o mejorar modelos de IA de terceros.
+
+Impacto descrito: Se establece una nueva restricción sobre el uso de los datos del cliente, limitando su aplicación en el desarrollo de sistemas de inteligencia artificial externos.",,"No training of third party AI models. Staffbase will not use any Customer Content to train, develop or improve
+third-party AI models.",SIN_EVIDENCIA,LOCALIZADA,SI,PENDIENTE_REVISION,PENDIENTE,
